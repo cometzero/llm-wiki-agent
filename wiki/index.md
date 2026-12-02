@@ -4,6 +4,10 @@
 - [Overview](overview.md) — living synthesis
 
 ## Sources
+- [EponaX 한국어 기술 번역](sources/eponax-2611-35081-paper-ko.md) — CC BY 4.0 본문 기술 절·수식 1–14·원문 표 1–12·그림 8개
+- [EponaX 분석](sources/eponax-2611-35081-analysis.md) — hierarchy-wide trajectory refinement·실차 intervention taxonomy·검증 경계
+- [EponaX 핵심 참고문헌 9편](sources/eponax-2611-35081-references.md) — tokenizer·WALT·flow·NAVSIM 계보
+- [EponaX 핵심 기술 학습](sources/eponax-2611-35081-learning.md) — token budget·recurrent state 교육 예제 2개 실행 검증
 - [LWN Weekly 2026-11-12 한국어 기술 리포트](sources/lwn-weekly-edition-2026-11-12-1105460.md) — 특집 5편 번역·단신 요약·57개 각주·보안 870행·patch 79개
 - [WorldLeague 한국어 기술 번역](sources/worldleague-2611-30989-paper-ko.md) — CC BY 4.0 본문·선별 부록·원문 표·그림
 - [WorldLeague 분석](sources/worldleague-2611-30989-analysis.md) — physical goal·constraint·QA·closed-loop 경계
@@ -394,6 +398,7 @@
 - [Object-Centric Residual RL Korean Technical Translation](sources/object-centric-residual-rl-vla-enhancement-2606-18953-paper-ko.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 - [Qwen-RobotNav Korean Technical Translation](sources/qwen-robotnav-2606-18112-paper-ko.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 ## Entities
+- [EponaX](entities/EponaX.md) — multi-view world-action planner와 Shanghai 실차 평가
 - [Synaptics](entities/Synaptics.md) — DisplayLink 특허 주장 사례의 당사자
 - [DisplayLink](entities/DisplayLink.md) — Linux dock 지원과 특허·상호운용성
 - [WorldLeague](entities/WorldLeague.md) — physical goal·constraint 기반 VLM/VLA/WAM benchmark
@@ -949,6 +954,7 @@
 - [Nvidia Robotics](entities/NvidiaRobotics.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 - [Qwen-RobotNav](entities/QwenRobotNav.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 ## Concepts
+- [Recurrent Trajectory Conditioning](concepts/RecurrentTrajectoryConditioning.md) — flow step별 block-local condition refinement
 - [Dynamic Linker Hardening](concepts/DynamicLinkerHardening.md) — glibc loader 정책과 binary 호환성
 - [User Namespace and File Capabilities](concepts/UserNamespaceFileCapabilities.md) — UID mapping과 file capability의 격리 경계
 - [Secure Hibernation](concepts/SecureHibernation.md) — lockdown hibernation의 신뢰 경계

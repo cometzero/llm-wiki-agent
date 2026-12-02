@@ -1,0 +1,104 @@
+{
+  "id": "2611.35081",
+  "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+  "week": "2026-W49",
+  "category": "raw/Robotics/HuggingFaceWeeklyPapers",
+  "source_url": "https://arxiv.org/html/2611.35081v1",
+  "hf_url": "https://huggingface.co/papers/2611.35081",
+  "arxiv_url": "https://arxiv.org/abs/2611.35081",
+  "pdf_url": "https://arxiv.org/pdf/2611.35081",
+  "license": "CC BY 4.0",
+  "license_url": "http://creativecommons.org/licenses/by/4.0/",
+  "selected_reason": "Current-week HF rank 1, 113 votes in pre-run; directly relevant to E2E driving/world-action deployment. No prior analysis found by id or title.",
+  "duplicate_check": {
+    "raw_matches": 0,
+    "wiki_matches": 0
+  },
+  "retrieval": {
+    "hf": {
+      "url": "https://huggingface.co/papers/2611.35081",
+      "status": 200,
+      "bytes": 199560
+    },
+    "project": {
+      "url": "https://garlicba.github.io/EponaX/",
+      "status": 200,
+      "bytes": 12686
+    },
+    "taxonomy": {
+      "url": "https://raw.githubusercontent.com/worldbench/awesome-vla-for-ad/main/README.md",
+      "status": 200,
+      "bytes": 160850
+    },
+    "anchor": {
+      "url": "https://worldbench.github.io/vla4ad",
+      "status": 200,
+      "bytes": 152949
+    },
+    "s2": {
+      "url": "https://api.semanticscholar.org/graph/v1/paper/arXiv:2611.35081/references?fields=title,authors,year,externalIds,url&limit=100",
+      "status": 200,
+      "bytes": 98838
+    }
+  },
+  "figures": [
+    {
+      "path": "figures/eponax-framework.png",
+      "url": "https://arxiv.org/html/2611.35081v1/eponax-framework.png",
+      "sha256": "c2b55454317276040a8b39c76a7e9740bcf3daef64cd2144b60aeba640cf1b9c",
+      "bytes": 905319,
+      "verified": true
+    },
+    {
+      "path": "figures/mvtok_details.png",
+      "url": "https://arxiv.org/html/2611.35081v1/mvtok_details.png",
+      "sha256": "ad3248278101c057a0806bb3e80ac0cc000d265742f2ac15c3a482f5b209ae87",
+      "bytes": 385369,
+      "verified": true
+    },
+    {
+      "path": "figures/structure.svg",
+      "url": "https://arxiv.org/html/2611.35081v1/structure.svg",
+      "sha256": "e6bc54d43fb46200a723c556073a1435be3b36d7523996618e91f9610df8b026",
+      "bytes": 220760,
+      "verified": true
+    },
+    {
+      "path": "figures/pretrain_ppt_slide2.png",
+      "url": "https://arxiv.org/html/2611.35081v1/pretrain_ppt_slide2.png",
+      "sha256": "ff87ac5b3fbeb3733ae059fa6eb919610ddaf24348b822a40b2b74d22297904a",
+      "bytes": 162434,
+      "verified": true
+    },
+    {
+      "path": "figures/camera-layout.png",
+      "url": "https://arxiv.org/html/2611.35081v1/camera-layout.png",
+      "sha256": "31f98da01b1f3e46af0ebba93e54a71cc6ac377e6610020ee2089c8e6a909b9a",
+      "bytes": 456445,
+      "verified": true
+    },
+    {
+      "path": "figures/Table_5.png",
+      "url": "https://arxiv.org/html/2611.35081v1/Table_5.png",
+      "sha256": "e3760b14b808e4dee329a41d757e16820d992a880e1b6621854812db269cf359",
+      "bytes": 387128,
+      "verified": true
+    },
+    {
+      "path": "figures/eponax-trajae-cosine-2x2.png",
+      "url": "https://arxiv.org/html/2611.35081v1/eponax-trajae-cosine-2x2.png",
+      "sha256": "d3e6af1d823874dc61f0cb6fbfb16c0ccb1d3e5ff5ea24ee360be6c33b60d3a7",
+      "bytes": 80667,
+      "verified": true
+    },
+    {
+      "path": "figures/eponax-attention-2x2.png",
+      "url": "https://arxiv.org/html/2611.35081v1/eponax-attention-2x2.png",
+      "sha256": "a802d73951caee606a7c2ccb8abeecbd75770074686484afe16ae4af3f82ce9e",
+      "bytes": 84532,
+      "verified": true
+    }
+  ],
+  "translation_scope": "Abstract, all technical main sections with equations, original tables, selected supplement captions; not a line-by-line rendering of bibliography/author contribution credits.",
+  "ingested_at_kst": "2026-12-02"
+}

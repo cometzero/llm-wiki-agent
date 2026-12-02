@@ -1,0 +1,36 @@
+{
+  "paper_id": "2611.35081",
+  "numbered_tables": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "figures": 8,
+  "python_examples": [
+    {
+      "example": 1,
+      "stdout": "{'tokens_per_frame': 1163, 'vehicle_history_tokens': 3489, 'navsim_history_tokens': 4652, 'all_interventions_per_100km_approx': 26.67, 'safety_subset_per_100km_approx': 5.0}\n",
+      "status": "passed"
+    },
+    {
+      "example": 2,
+      "stdout": "{'fixed': 0.994614, 'recurrent': 1.076815, 'steps': 5}\n",
+      "status": "passed"
+    }
+  ],
+  "raw_markdown": [
+    "raw/Robotics/HuggingFaceWeeklyPapers/2026-W49/eponax-2611-35081/analysis.md",
+    "raw/Robotics/HuggingFaceWeeklyPapers/2026-W49/eponax-2611-35081/learning.md",
+    "raw/Robotics/HuggingFaceWeeklyPapers/2026-W49/eponax-2611-35081/paper-ko.md",
+    "raw/Robotics/HuggingFaceWeeklyPapers/2026-W49/eponax-2611-35081/references.md"
+  ]
+}

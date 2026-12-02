@@ -1,5 +1,10 @@
 # Wiki Overview
 
+## 2026-W49: Hierarchy-Wide Trajectory Refinement와 Benchmark–Vehicle 간극
+- [[EponaX]]는 정면 detail·다섯 surround view의 compact geometry-aware token·semantically aligned route를 shared temporal backbone에 통합한다. Future RGB/depth/semantics는 training-only supervision이며 배포에서는 numeric trajectory만 생성한다. Language backbone 사용을 자유형 text-action reasoning과 동일시하지 않는다.
+- [[RecurrentTrajectoryConditioning]]은 trajectory generation 중 block별 condition을 갱신한다. [[OSWAM]]의 step reduction과는 다른 interface 축이다. All-layer 대 last-layer는 NAVSIM 점수가 유사해도 R1 실차 intervention 9 대 76회로 차이가 났지만 traffic이 달라지는 single-lap 비교라는 한계를 유지한다.
+- 약 240km에서 전체 intervention 64회와 safety-related subset 12회를 구분한다. Pooled safety 약 5회/100km를 모든 route에 적용하지 않으며 R1은 10.3회다. Dual RTX 5090 replica의 10Hz는 single-GPU/NPU latency나 formal safety 보증이 아니다. CC BY 4.0 본문 기술 번역·수식 1–14·원문 표 1–12·검증한 main figure 8개와 교육 Python 2개를 추가했다.
+
 ## 2026-11-12 LWN Weekly: Governance와 Runtime Trust Boundaries
 - [[DisplayLink]]/[[Synaptics]] 사례와 [[Git]] LLM 정책 논의는 upstream 기여의 기술적 타당성 외에도 특허 위험·의사결정 절차·책임 경계가 필요함을 보여 준다.
 - [[SecureHibernation]], [[UserNamespaceFileCapabilities]], [[DynamicLinkerHardening]]은 boot·ID mapping·ELF loading을 통과하는 권한과 신뢰를 end-to-end로 검증해야 한다는 공동 주제다.

@@ -1616,3 +1616,11 @@ Added licensed feature translations (5), unlicensed brief digests, 57 explanator
 ## [2026-11-27] graph | Knowledge graph rebuilt
 
 3266 nodes, 11039 edges (11039 extracted, 0 inferred).
+
+## [2026-12-02] ingest | EponaX (Hugging Face Weekly 2026-W49)
+
+Added four Korean raw deliverables, eight verified technical figures, all twelve numbered original tables, nine selected references and two executed educational Python examples. Duplicate ID/title checks were clean and already-analyzed WorldLeague was excluded. CC BY 4.0 main technical-section translation preserves equations 1–14; selected appendices and author credits/bibliography omission are explicit. Source pages preserve exact nested raw paths and final-byte hashes. NVIDIA ingest returned EOL HTTP 410; one bounded Codex fallback found CLI absent, so four source pages plus EponaX entity and RecurrentTrajectoryConditioning concept were materialized deterministically. Existing overview and multi-source pages are retained. Normal semantic graph inference repeated HTTP 410 and was bounded at 90s; extracted-wikilink fallback is used. Total versus safety-related interventions, route-specific rates and dual-GPU cadence remain distinct.
+
+## [2026-12-02] graph | Knowledge graph rebuilt
+
+3272 nodes, 11068 edges (11068 extracted, 0 inferred).
