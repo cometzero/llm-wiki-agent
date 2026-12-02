@@ -46,9 +46,33 @@
     "2610.35850",
     "2611.01729",
     "2611.21607",
-    "2611.30989"
+    "2611.30989",
+    "2611.35081"
   ],
   "runs": [
+    {
+      "date_kst": "2026-12-02 09:40:25 KST",
+      "week": "2026-W49",
+      "selected_paper_ids": ["2611.35081"],
+      "papers": [
+        {
+          "id": "2611.35081",
+          "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+          "week": "2026-W49",
+          "category": "raw/Robotics/HuggingFaceWeeklyPapers",
+          "raw_dir": "raw/Robotics/HuggingFaceWeeklyPapers/2026-W49/eponax-2611-35081"
+        }
+      ],
+      "raw_paths": [
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W49/eponax-2611-35081/paper-ko.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W49/eponax-2611-35081/analysis.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W49/eponax-2611-35081/references.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W49/eponax-2611-35081/learning.md"
+      ],
+      "commit_hash": "760f0794ef37826e48a9c2c02ac980a9280ddb90",
+      "notes": "Current-week rank-1 direct E2E driving/world-action deployment selection. Raw/wiki id and distinctive-title duplicate searches were clean; WorldLeague excluded. Four CC BY 4.0 Korean technical deliverables, equations 1–14, all 12 numbered tables including inline/SVG-layout tables, eight PNG/SVG assets verified and hashed, nine references cross-checked with original bibliography. Semantic Scholar first page returned 100 records with next=100; original bibliography has 130 entries. Four exact-path/final-byte-hash source pages, EponaX entity and RecurrentTrajectoryConditioning concept. Prior overview preserved and independent exact-path index audit found zero missing among 3271 content pages. Two final-Markdown Python examples passed. Content pushed and exact remote personal hash read back before state update.",
+      "limitations": "Detailed main technical-section translation is not a sentence-by-sentence complete replacement; author contributions, full bibliography prose and some supplement are omitted explicitly. Eight selected main technical figures retained; third-party map images not redistributed. NVIDIA ingest returned EOL HTTP 410, one bounded Codex fallback found CLI absent; deterministic wiki materialization completed. Normal graph inference bounded at 90s after repeated HTTP 410, --no-infer rebuilt 3272 nodes/11068 extracted edges; networkx absent. No independent model training, vehicle rollout, or NPU benchmark. Total interventions and safety subset, route-specific rates and dual-GPU update cadence are distinguished."
+    },
     {
       "date_kst": "2026-11-25 09:40:25 KST",
       "week": "2026-W48",
