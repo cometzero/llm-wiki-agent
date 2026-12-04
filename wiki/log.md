@@ -1624,3 +1624,11 @@ Added four Korean raw deliverables, eight verified technical figures, all twelve
 ## [2026-12-02] graph | Knowledge graph rebuilt
 
 3272 nodes, 11068 edges (11068 extracted, 0 inferred).
+
+## [2026-12-04] ingest | LWN Weekly 2026-11-19 (1107147)
+
+Added four licensed full feature translations, 13 independent article/brief digests, 41 explanatory footnotes, four original image URLs, 966 exact advisory rows and 56 patch/release records. New source/full SHA-256 and Buildroot/Zellij entities plus CxxContracts/Futex concepts were materialized deterministically after NVIDIA EOL HTTP 410 and one Codex retry found CLI absent. Prior multi-source pages and corpus overview are preserved. PDF remains build-only. Latest December 3 edition excluded; November 26 regular edition was skipped for Thanksgiving per source notice.
+
+## [2026-12-04] graph | Knowledge graph rebuilt
+
+3277 nodes, 11085 edges (11085 extracted, 0 inferred).

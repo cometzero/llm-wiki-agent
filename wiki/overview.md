@@ -1,5 +1,10 @@
 # Wiki Overview
 
+## 2026-11-19 LWN Weekly: Contracts, Fairness, and Sustainable Tooling
+- [[CxxContracts]]와 [[Futex]] PING은 선언된 correctness와 실제 실행 정책을 구분해야 함을 보여 준다. 언어의 pre/postcondition은 검사·compiler 경험이, lock의 fairness는 throughput·cache·scheduler context의 trade-off가 뒤따른다. 발행 당시 제안을 최종 채택 상태로 해석하지 않는다.
+- [[Buildroot]]의 25년은 embedded build의 작고 이해하기 쉬운 도구라는 가치와 review·CI·SBOM·LTS 재원을 연결한다. [[Zellij]]는 terminal 기능의 통합에도 session lifecycle·remote token·plugin 신뢰 경계가 남음을 보여 준다.
+- [[lwn-weekly-edition-2026-11-19-1107147]]은 CC BY-SA 특집 4편 전체 번역과 라이선스 미확인 Julia/단신 13개 독자 요약을 분리한다. 41개 해설 각주·원문 그림 URL 4개·보안 966행·patch/release 56개를 보존하며 당시 보안·릴리스를 현재 권고로 오해하지 않는다.
+
 ## 2026-W49: Hierarchy-Wide Trajectory Refinement와 Benchmark–Vehicle 간극
 - [[EponaX]]는 정면 detail·다섯 surround view의 compact geometry-aware token·semantically aligned route를 shared temporal backbone에 통합한다. Future RGB/depth/semantics는 training-only supervision이며 배포에서는 numeric trajectory만 생성한다. Language backbone 사용을 자유형 text-action reasoning과 동일시하지 않는다.
 - [[RecurrentTrajectoryConditioning]]은 trajectory generation 중 block별 condition을 갱신한다. [[OSWAM]]의 step reduction과는 다른 interface 축이다. All-layer 대 last-layer는 NAVSIM 점수가 유사해도 R1 실차 intervention 9 대 76회로 차이가 났지만 traffic이 달라지는 single-lap 비교라는 한계를 유지한다.

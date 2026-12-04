@@ -4,6 +4,7 @@
 - [Overview](overview.md) — living synthesis
 
 ## Sources
+- [LWN Weekly 2026-11-19 한국어 기술 리포트](sources/lwn-weekly-edition-2026-11-19-1107147.md) — 특집 4편 번역·단신 13개 독자 요약·41개 각주·보안 966행·patch/release 56개
 - [EponaX 한국어 기술 번역](sources/eponax-2611-35081-paper-ko.md) — CC BY 4.0 본문 기술 절·수식 1–14·원문 표 1–12·그림 8개
 - [EponaX 분석](sources/eponax-2611-35081-analysis.md) — hierarchy-wide trajectory refinement·실차 intervention taxonomy·검증 경계
 - [EponaX 핵심 참고문헌 9편](sources/eponax-2611-35081-references.md) — tokenizer·WALT·flow·NAVSIM 계보
@@ -398,6 +399,8 @@
 - [Object-Centric Residual RL Korean Technical Translation](sources/object-centric-residual-rl-vla-enhancement-2606-18953-paper-ko.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 - [Qwen-RobotNav Korean Technical Translation](sources/qwen-robotnav-2606-18112-paper-ko.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 ## Entities
+- [Buildroot](entities/Buildroot.md) — embedded Linux build·CI·LTS lifecycle
+- [Zellij](entities/Zellij.md) — terminal workspace·session·remote/plugin 신뢰 경계
 - [EponaX](entities/EponaX.md) — multi-view world-action planner와 Shanghai 실차 평가
 - [Synaptics](entities/Synaptics.md) — DisplayLink 특허 주장 사례의 당사자
 - [DisplayLink](entities/DisplayLink.md) — Linux dock 지원과 특허·상호운용성
@@ -954,6 +957,8 @@
 - [Nvidia Robotics](entities/NvidiaRobotics.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 - [Qwen-RobotNav](entities/QwenRobotNav.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 ## Concepts
+- [C++ Contracts](concepts/CxxContracts.md) — pre/postcondition·검사 정책·표준화의 구현 경험
+- [Futex](concepts/Futex.md) — user/kernel 동기화·fairness·PING proxy execution 제안
 - [Recurrent Trajectory Conditioning](concepts/RecurrentTrajectoryConditioning.md) — flow step별 block-local condition refinement
 - [Dynamic Linker Hardening](concepts/DynamicLinkerHardening.md) — glibc loader 정책과 binary 호환성
 - [User Namespace and File Capabilities](concepts/UserNamespaceFileCapabilities.md) — UID mapping과 file capability의 격리 경계
