@@ -1,0 +1,149 @@
+{
+  "id": "2612.05699",
+  "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+  "authors": [
+    "Pengyu Yan",
+    "Yichen Zhu",
+    "Kaixuan Wang",
+    "Zecong Tang",
+    "Shaojia Xing",
+    "Yechi Liu",
+    "Haoran Li",
+    "Lingyi Meng",
+    "Songkai Cheng",
+    "Tianjian Gao",
+    "Bolin Zhang",
+    "Ping Luo",
+    "Yu Zhang"
+  ],
+  "week": "2026-W50",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "html_url": "https://arxiv.org/html/2612.05699v1",
+  "source_url": "https://arxiv.org/abs/2612.05699",
+  "hf_url": "https://huggingface.co/papers/2612.05699",
+  "selected_reason": "Current-week high-score manipulation VLM-to-VLA capability-transfer study; raw/wiki exact ID and distinctive title absent. One deep-read selected to prioritize evidence quality.",
+  "figures": [
+    {
+      "figure": 1,
+      "path": "figures/figure-01-1.png",
+      "url": "https://arxiv.org/html/2612.05699v1/method_overview_2.png",
+      "caption": "Figure 1 : Overview. We evaluate 12 VLMs on VLM-VLA-Bench and adapt five matched backbones\ninto VLA policies under the Starvla PI-v3 adaptation framework.\nOffline accuracy is compared with closed-loop success on the full\nRoboTwin evaluation suite.",
+      "sha256": "aabe6c7a5f534109dbcf429da87eca44d5eb75fe52b37a12796b8e74cce6b124"
+    },
+    {
+      "figure": 2,
+      "path": "figures/figure-02-1.png",
+      "url": "https://arxiv.org/html/2612.05699v1/benchmark_examples.png",
+      "caption": "Figure 2 : Representative examples from VLM-VLA-Bench.\nBackground colors distinguish four task categories:\nspatial understanding, semantic understanding, planning,\nand progress and failure.\nIcons indicate the input types supported by each task.\nFor clarity, only simplified versions with ground-truth answers\nare presented here, omitting distractors.",
+      "sha256": "a87b4714e7115f0bfbb6592adeaf9bde0872032bef9915ebee4b65d86a07c2d8"
+    },
+    {
+      "figure": 3,
+      "path": "figures/figure-03-1.svg",
+      "url": "https://arxiv.org/html/2612.05699v1/distributions.svg",
+      "caption": "Figure 3 : Task and input distributions across the single-view, multi-view, and sequential subsets of VLM-VLA-Bench. Sector sizes are adjusted for readability.",
+      "sha256": "e8f5aa46dba313e24955758000e5de1b12145de0cbf90fb0815b113a22aef308"
+    },
+    {
+      "figure": 4,
+      "path": "figures/figure-04-1.svg",
+      "url": "https://arxiv.org/html/2612.05699v1/vla_success_by_input.svg",
+      "caption": "Figure 4 : Closed-loop success on RoboTwin for five VLM backbones under two VLA training settings.",
+      "sha256": "8506e4b449cd08917e46373177e77a09455ccdd3a199c3047e5bb81a99680ac7"
+    },
+    {
+      "figure": 5,
+      "path": "figures/figure-05-1.svg",
+      "url": "https://arxiv.org/html/2612.05699v1/channel_overlap.svg",
+      "caption": "Figure 5 : Overlap between predicted and observed VLA channels on eight held-out scene pairs for visual position swaps (Q1, top) and instruction role swaps (Q2, bottom). Panel means are given for localized and layer-matched random VLM channels, respectively. Random results average five independent fits.",
+      "sha256": "7199cb7f135d32ce21ec3ebadbd69c11cc21dce8bcd76ca86576412054aa7a5b"
+    },
+    {
+      "figure": 6,
+      "path": "figures/figure-06-1.svg",
+      "url": "https://arxiv.org/html/2612.05699v1/supplementary_experiments.svg",
+      "caption": "Figure 6 : Supplementary experiments.\n(a) Data and action-head capacity.\n(b) Training budget.\nAll configurations are evaluated on 50 RoboTwin\ntasks with 100 trials per task.",
+      "sha256": "5c53f2a95213acebcdc49d815975fb601ca17188c33417ebb2bf4697b48406f7"
+    },
+    {
+      "figure": 7,
+      "path": "figures/figure-07-1.png",
+      "url": "https://arxiv.org/html/2612.05699v1/benchmark_construction_v2.png",
+      "caption": "Figure 7 : Question construction for representative examples in VLM-VLA-Bench.",
+      "sha256": "694ab33cf4f19c7d126f53763b404424b9c72e2e19773ed21ffc01fdf62c4ab5"
+    },
+    {
+      "figure": 8,
+      "path": "figures/figure-08-1.png",
+      "url": "https://arxiv.org/html/2612.05699v1/correlation_heatmap_mv.png",
+      "caption": "Figure 8 : Task-level correlations for MV VLA policies across five backbones. Panels show Pearson’s r r , Spearman’s ρ \\rho , and the two-sided exact p p -value for ρ \\rho . Rows are RoboTwin tasks; columns are VQA tasks grouped by input type. The final row uses mean success over 50 RoboTwin tasks; the final column within each group pools VQA questions by sample count. Gray indicates undefined correlations.",
+      "sha256": "1816a4d31b61d0641d17017b77d2d22533133936efd8b55e9cce99f470892102"
+    },
+    {
+      "figure": 9,
+      "path": "figures/figure-09-1.png",
+      "url": "https://arxiv.org/html/2612.05699v1/correlation_heatmap_mvs.png",
+      "caption": "Figure 9 : Task-level correlations for MVS VLA policies across five backbones. Panels, task ordering, input groups, aggregation rules, and color scales follow Figure 8 .",
+      "sha256": "c306072ec2c4de806e6b9e09ed1026e40127f45edb2cce0fcaf8ddbdad8b74bb"
+    },
+    {
+      "figure": 10,
+      "path": "figures/figure-10-1.png",
+      "url": "https://arxiv.org/html/2612.05699v1/visual_pca_depth_by_model.png",
+      "caption": "Figure 10 : PCA visualization of visual representations before\nand after policy training.\nCircles and crosses indicate\nbase VLMs and trained VLAs, respectively.\nLines connect paired samples.\nEach point cloud is isotropically rescaled about its\noriginal centroid to a matched RMS radius for display.",
+      "sha256": "7d29e0a2bbe97b7ea5e7d329b196033317367a2315ec95c4d7d6d9aede0020a0"
+    },
+    {
+      "figure": 11,
+      "path": "figures/figure-11-1.svg",
+      "url": "https://arxiv.org/html/2612.05699v1/interpretability_analysis.svg",
+      "caption": "Figure 11 : Task separability and its association with downstream policy success.\n(a) Visual and language task separability across four normalized\ndepths for five pretrained VLMs.\n(b) Pearson correlations between task separability and RoboTwin\npolicy success.",
+      "sha256": "930402fa648615815e173eee990cad1a3acac76caba05bd5758af6e619a55268"
+    },
+    {
+      "figure": 12,
+      "path": "figures/figure-12-1.png",
+      "url": "https://arxiv.org/html/2612.05699v1/case_study_rgb.png",
+      "caption": "Figure 12 : Color-based block ranking. Rows show Qwen3.5-2B (failure), 4B (success), and 9B (success), from top to bottom. The twelve frames in each row are ordered chronologically from left to right.",
+      "sha256": "0fc70998395d1503ba8f855d79a6456c7db4fb98b6da0c5b417d8d64b9509b9d"
+    },
+    {
+      "figure": 13,
+      "path": "figures/figure-13-1.png",
+      "url": "https://arxiv.org/html/2612.05699v1/case_study_size.png",
+      "caption": "Figure 13 : Size-based block ranking. Rows show Qwen3.5-2B (success), 4B (success), and 9B (failure), from top to bottom. The twelve frames in each row are ordered chronologically from left to right.",
+      "sha256": "f728bd596d376e8dcd039fa47c40e861f3c2839ac26fe7b5e41ad8dbb076cee6"
+    },
+    {
+      "figure": 14,
+      "path": "figures/figure-14-1.png",
+      "url": "https://arxiv.org/html/2612.05699v1/human_review_interface.png",
+      "caption": "Figure 14 : Screenshot of the actual benchmark review interface.\nReviewers inspect observations, questions, options, and candidate\nanswers and record acceptance or rejection.\nThe local directory path is redacted.",
+      "sha256": "9cf9c6314b8cfa374d26efa154dc7341a75b3d50286e586a3f32366a0a419916"
+    },
+    {
+      "figure": 15,
+      "path": "figures/figure-15-1.png",
+      "url": "https://arxiv.org/html/2612.05699v1/rejected_examples.png",
+      "caption": "Figure 15 : Examples with recorded manual rejection decisions:\n(a) trajectory decision and (b) progress recognition.\nImages and candidate labels come from the rejected records.\nThe explanatory text summarizes visible issues identified during\ninspection rather than reasons recorded in the original review logs.",
+      "sha256": "0a80d92e87fd622f7de97ac80e01fd14490ef80a43b920d3c1985eb0c4c415e6"
+    }
+  ],
+  "original_bibliography_count": 57,
+  "semantic_scholar_status": 200,
+  "submitted": "2026-12-03",
+  "semantic_scholar_reference_count": 46,
+  "selected_reference_ids": [
+    "2410.24164",
+    "2307.15818",
+    "2505.15517",
+    "2506.18088",
+    "2403.12945",
+    "2604.05014",
+    "2601.03309",
+    "2605.30117",
+    "2505.23705"
+  ],
+  "translation_scope": "Detailed Korean main technical-section translation, selected appendix, all 14 original tables; not a sentence-by-sentence full replacement."
+}

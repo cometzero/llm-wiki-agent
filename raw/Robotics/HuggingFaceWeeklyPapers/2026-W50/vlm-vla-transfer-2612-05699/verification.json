@@ -1,0 +1,36 @@
+{
+  "paper_id": "2612.05699",
+  "figure_count": 15,
+  "original_table_count": 14,
+  "original_bibliography_count": 57,
+  "semantic_scholar_reference_count": 46,
+  "table_means_verified": {
+    "MV": [
+      76.08,
+      72.72,
+      81.14,
+      79.4,
+      81.94
+    ],
+    "MVS": [
+      82.44,
+      77.74,
+      82.66,
+      88.38,
+      88.98
+    ]
+  },
+  "educational_python_blocks": 2,
+  "educational_outputs": [
+    "projection q=0.25; orthogonal residual squared=9.0",
+    "n=5, permutations=120, rho=0.9, exact two-sided p=0.083333"
+  ],
+  "model_training_reproduced": false,
+  "robot_rollouts_reproduced": false,
+  "raw_sha256": {
+    "analysis.md": "92f224ad96a5b82ba6161981fa64156f004c5f6b5cca4fad60e6dfd0696a3ce3",
+    "paper-ko.md": "2e177060a8a187b3c9359ac146bcd36314a7fd2456c7c7daa7b73df8ae551e8f",
+    "learning.md": "712ad3a3fe1e397caae016e51d8873f93902824467ec7c3ff55c1d466e537a33",
+    "references.md": "3d20b2356efaac29edec1c2ceeb0eba15f824a52d7bc40f2257a0475f8edc0a9"
+  }
+}

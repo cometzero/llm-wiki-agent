@@ -1,5 +1,12 @@
 # Wiki Overview
 
+## 2026-W50: VLM Capability에서 Numerical Action까지의 증거 사슬
+- [[VLMVLACapabilityTransfer]]는 11,376 manipulation VQA·12 VLM과 다섯 backbone의 MV/MVS PI-v3 adaptation을 연결한다. [[ScaleVLA]]의 frozen feature 활용과 달리 전체 fine-tuning하며 layerwise feature가 50×14 absolute joint command를 condition한다.
+- [[CapabilityActionTransferAnalysis]]는 measurement·association·intervention·outcome을 분리한다. Matched MV/MVS Pearson r=0.845/0.694, exact Spearman p=0.133/0.083은 작은 다섯-backbone cohort의 관계다. Action-head width를 바꾸면 4B/2B 순위가 뒤집혀 backbone score가 충분조건이 아님을 보여 준다.
+- Q1/Q2 projector patching의 layer-28 q=0.2369/0.2383은 action 방향 projection이지 success gain이 아니다. Q2 channel overlap 15.05 대 random 14.92%의 작은 차이와 selected-pair bias를 보존한다. Robot simulation 결과를 vehicle closed-loop·NPU latency·formal safety로 확대하지 않는다.
+- CC BY 4.0 기술 번역·선별 부록·수식 1–5·표 1–14·검증한 그림 15개와 교육 Python 두 block을 추가했다. NVIDIA EOL/Codex CLI 부재로 자동 ingest 대신 exact-path/hash source 네 개를 직접 materialize했다. 기존 corpus synthesis는 유지한다.
+
+
 ## 2026-11-19 LWN Weekly: Contracts, Fairness, and Sustainable Tooling
 - [[CxxContracts]]와 [[Futex]] PING은 선언된 correctness와 실제 실행 정책을 구분해야 함을 보여 준다. 언어의 pre/postcondition은 검사·compiler 경험이, lock의 fairness는 throughput·cache·scheduler context의 trade-off가 뒤따른다. 발행 당시 제안을 최종 채택 상태로 해석하지 않는다.
 - [[Buildroot]]의 25년은 embedded build의 작고 이해하기 쉬운 도구라는 가치와 review·CI·SBOM·LTS 재원을 연결한다. [[Zellij]]는 terminal 기능의 통합에도 session lifecycle·remote token·plugin 신뢰 경계가 남음을 보여 준다.
