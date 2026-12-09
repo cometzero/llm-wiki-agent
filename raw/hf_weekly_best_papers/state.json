@@ -47,9 +47,33 @@
     "2611.01729",
     "2611.21607",
     "2611.30989",
-    "2611.35081"
+    "2611.35081",
+    "2612.05699"
   ],
   "runs": [
+    {
+      "date_kst": "2026-12-09 09:40:25 KST",
+      "week": "2026-W50",
+      "selected_paper_ids": ["2612.05699"],
+      "papers": [
+        {
+          "id": "2612.05699",
+          "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+          "week": "2026-W50",
+          "category": "raw/Robotics/HuggingFaceWeeklyPapers",
+          "raw_dir": "raw/Robotics/HuggingFaceWeeklyPapers/2026-W50/vlm-vla-transfer-2612-05699"
+        }
+      ],
+      "raw_paths": [
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W50/vlm-vla-transfer-2612-05699/paper-ko.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W50/vlm-vla-transfer-2612-05699/analysis.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W50/vlm-vla-transfer-2612-05699/references.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W50/vlm-vla-transfer-2612-05699/learning.md"
+      ],
+      "commit_hash": "1797db8a57b0a27b01f36b42c5e5b2ec03683685",
+      "notes": "Current-week high-score VLM-to-VLA manipulation transfer study; exact ID and distinctive title absent from raw/wiki before selection. EponaX excluded as already analyzed. Four Korean CC BY 4.0 technical deliverables; equations 1–5, all 14 original tables, 15 PNG/SVG figures verified/hashed, nine original-bibliography-cross-checked references. Semantic Scholar returned 46 records versus 57 original bibliography entries. Both 50-task success means recomputed; two final-Markdown educational Python blocks executed. Four exact nested-path/final-byte-hash source pages, one entity, one concept; independent exact-path index audit and global wikilink validation passed. Content push verified by exact origin/personal read-back before this state update.",
+      "limitations": "Detailed main technical-section translation and selected appendices are not a sentence-by-sentence full replacement. NVIDIA ingest failed with EOL HTTP 410; one bounded Codex fallback failed because CLI is absent; wiki materialized manually. Normal semantic graph bounded at 90 seconds after repeated HTTP 410, then --no-infer rebuilt 3283 nodes and 11119 extracted edges; networkx unavailable. No model training, robot rollout, real-vehicle safety or NPU performance reproduction. Correlation n=5 and exact p=0.133/0.083, selected-pair bias, small Q2 channel-overlap advantage and projection-versus-success distinction preserved."
+    },
     {
       "date_kst": "2026-12-02 09:40:25 KST",
       "week": "2026-W49",
