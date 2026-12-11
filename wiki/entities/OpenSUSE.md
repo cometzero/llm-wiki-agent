@@ -2,8 +2,8 @@
 title: "openSUSE"
 type: entity
 tags: [linux-distribution, community, suse]
-sources: [lwn-weekly-edition-2026-05-21-1072730]
-last_updated: 2026-05-29
+sources: [lwn-weekly-edition-2026-05-21-1072730, lwn-weekly-edition-2026-12-03-1108400]
+last_updated: 2026-12-11
 ---
 
 ## Overview
@@ -20,3 +20,8 @@ last_updated: 2026-05-29
 - [[Debian]] — 중앙화된 계정 서비스 부재 비교
 - [[OpenBuildService]] — 핵심 인프라
 - [[CodeOfConduct]] — 포용 원칙과 충돌
+
+## 2026-12: Installer Transition
+[[AgamaInstaller]]의 Tumbleweed 전환은 YaST 유지보수 종료·profile 기반 재현성과 수동 package 선택·낮은 RAM 환경의 trade-off를 함께 다룬다. 발행 당시 연말 전환 계획이며 2GB 우회 설치 성공은 확인되지 않았다.
+
+출처: [[lwn-weekly-edition-2026-12-03-1108400]].

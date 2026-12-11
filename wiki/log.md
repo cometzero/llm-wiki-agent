@@ -1640,3 +1640,15 @@ Added four licensed full feature translations, 13 independent article/brief dige
 ## [2026-12-09] ingest | HF Weekly 2026-W50 VLM-VLA capability transfer
 
 Selected new arXiv:2612.05699 after exact-ID and distinctive-title searches found no raw/wiki analysis. Added four Korean technical deliverables under raw/Robotics/HuggingFaceWeeklyPapers/2026-W50/vlm-vla-transfer-2612-05699, CC BY 4.0 attribution, main technical-section translation and selected appendix (not sentence-by-sentence full replacement), equations 1–5, all 14 numbered tables, 15 decoded/parsed and hashed PNG/SVG figures, nine bibliography-cross-checked references, metadata and verification results. Two final-Markdown educational Python blocks passed; both 50-task table means independently recomputed. NVIDIA ingest returned EOL HTTP 410; one bounded Codex fallback failed because CLI is absent. Materialized four exact nested-path/final-byte-hash source pages plus one entity and one concept; preserved prior synthesis and indexed additions. Normal semantic graph bounded at 90 seconds after repeated HTTP 410; --no-infer rebuilt graph artifacts. No model training, robot rollout, vehicle safety or NPU benchmark reproduced. Existing EponaX excluded as already analyzed.
+
+## [2026-12-11] ingest | LWN.net Weekly Edition for December 3, 2026
+
+CC BY-SA feature translations 6; independent brief digests 16; footnotes 56; exact security rows 2012; patch/release records 130. Added source, five mechanism/project pages, and preserved older multi-source content in five updates. NVIDIA ingest returned EOL HTTP 410 and one Codex retry found CLI absent; final-byte full SHA-256 and nested source_file materialized manually. Cryptography research claims remain attributed and unverified; Fedora date inconsistency preserved with warning.
+
+## [2026-12-11] graph | Knowledge graph rebuilt
+
+3289 nodes, 11149 edges (11149 extracted, 0 inferred).
+
+## [2026-12-11] graph | Knowledge graph rebuilt
+
+3289 nodes, 11149 edges (11149 extracted, 0 inferred).

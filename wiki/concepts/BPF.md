@@ -1,15 +1,21 @@
 ---
 title: "BPF"
 type: concept
-tags: [placeholder]
-sources: [lwn-weekly-edition-2026-05-21-1072730]
-last_updated: 2026-05-29
+tags: [linux, bpf, verifier]
+sources: [lwn-weekly-edition-2026-05-21-1072730, lwn-weekly-edition-2026-12-03-1108400]
+last_updated: 2026-12-11
 ---
 
 ## Summary
 
-`BPF`는 [[lwn-weekly-edition-2026-05-21-1072730]]에서 언급된 기술 용어 또는 관련 프로젝트/개념이다. 이 페이지는 LWN Weekly Edition 2026-05-21 ingest 검증 중 깨진 위키링크를 해소하기 위해 만든 placeholder이며, 후속 ingest에서 더 자세한 설명으로 확장할 수 있다.
+BPF는 커널이 프로그램을 받아들일 때 verifier로 안전성을 분석하는 실행 기반이다. 이 페이지는 [[lwn-weekly-edition-2026-05-21-1072730]]의 용어 연결에서 시작했고, 2026-12-03호의 [[BPFStateSetVerification]] 분석으로 상태 정밀도·경로 폭증·실행 시간 제한의 맥락을 보완했다.
 
 ## Connections
 
 - [[lwn-weekly-edition-2026-05-21-1072730]] — 해당 주간 번역에서 언급된 출처.
+
+## Expanded Context: State Precision
+BPF는 커널이 load 시 verifier로 안전성을 분석하는 프로그램 실행 기반이다. [[BPFStateSetVerification]]은 basic-block 상태 집합으로 path explosion을 줄이면서 join의 precision·memory trade-off와 runtime loop bound를 구분한다. 기존 [[BPFScalarEvolution]]의 loop 분석 맥락을 보완한다.
+
+출처: [[lwn-weekly-edition-2026-12-03-1108400]].
+

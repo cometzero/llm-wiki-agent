@@ -1,5 +1,11 @@
 # Wiki Overview
 
+## 2026-12-03 LWN Weekly: Control-Flow, State Precision, and Migration Contracts
+- [[SyscallDispatchHardening]]과 [[KernelDriverBinding]]은 보안 표식·계측·진단 정책이 정상 실행·가상화 경로와 함께 검증되어야 함을 보여 준다. taint와 감염을 동일시하지 않으며 제안·revert·배포 상태를 구분한다.
+- [[BPFStateSetVerification]]은 상태 집합·join으로 path explosion을 줄이되 관계 정밀도를 잃을 수 있다. [[DNF5Migration]]과 [[AgamaInstaller]]의 전환도 단순한 새 command/UI보다 역의존성·재현성·자원 요구·유지보수 완료 조건이 중요하다.
+- [[lwn-weekly-edition-2026-12-03-1108400]]은 CC BY-SA 특집 6편 전체 번역·단신 16개 독자 요약·56개 각주·보안 2,012행·patch/release 130개를 보존한다. 암호 기사에서 전하는 ETH·ECDLP 등 강한 연구 주장은 원문 귀속이며 독립 검증·운영 권고로 채택하지 않는다.
+
+
 ## 2026-W50: VLM Capability에서 Numerical Action까지의 증거 사슬
 - [[VLMVLACapabilityTransfer]]는 11,376 manipulation VQA·12 VLM과 다섯 backbone의 MV/MVS PI-v3 adaptation을 연결한다. [[ScaleVLA]]의 frozen feature 활용과 달리 전체 fine-tuning하며 layerwise feature가 50×14 absolute joint command를 condition한다.
 - [[CapabilityActionTransferAnalysis]]는 measurement·association·intervention·outcome을 분리한다. Matched MV/MVS Pearson r=0.845/0.694, exact Spearman p=0.133/0.083은 작은 다섯-backbone cohort의 관계다. Action-head width를 바꾸면 4B/2B 순위가 뒤집혀 backbone score가 충분조건이 아님을 보여 준다.

@@ -4,6 +4,7 @@
 - [Overview](overview.md) — living synthesis
 
 ## Sources
+- [LWN Weekly 2026-12-03 한국어 기술 리포트](sources/lwn-weekly-edition-2026-12-03-1108400.md) — 허용 특집 6편·단신 16개·각주 56개·보안 2,012행·patch 130개
 - [VLM-VLA 능력 전이 한국어 기술 번역](sources/vlm-vla-transfer-2612-05699-paper-ko.md) — CC BY 4.0 본문·선별 부록·수식 1–5·표 1–14·그림 15개
 - [VLM-VLA 능력 전이 분석](sources/vlm-vla-transfer-2612-05699-analysis.md) — input-matched correlation·action-capacity confound·safety 경계
 - [VLM-VLA 핵심 참고문헌 9편](sources/vlm-vla-transfer-2612-05699-references.md) — API 46개와 원문 57개를 구분한 선행 연구 지도
@@ -403,6 +404,7 @@
 - [Object-Centric Residual RL Korean Technical Translation](sources/object-centric-residual-rl-vla-enhancement-2606-18953-paper-ko.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 - [Qwen-RobotNav Korean Technical Translation](sources/qwen-robotnav-2606-18112-paper-ko.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 ## Entities
+- [Agama Installer](entities/AgamaInstaller.md) — LWN 2026-12-03의 메커니즘·운영 경계
 - [VLM-VLA Capability Transfer Study](entities/VLMVLACapabilityTransfer.md) — manipulation 능력 점수·adapted VLA·counterfactual feature 연결
 - [Buildroot](entities/Buildroot.md) — embedded Linux build·CI·LTS lifecycle
 - [Zellij](entities/Zellij.md) — terminal workspace·session·remote/plugin 신뢰 경계
@@ -962,6 +964,10 @@
 - [Nvidia Robotics](entities/NvidiaRobotics.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 - [Qwen-RobotNav](entities/QwenRobotNav.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 ## Concepts
+- [DNF5 Migration](concepts/DNF5Migration.md) — LWN 2026-12-03의 메커니즘·운영 경계
+- [BPF State-Set Verification](concepts/BPFStateSetVerification.md) — LWN 2026-12-03의 메커니즘·운영 경계
+- [Kernel Driver Binding and Taint](concepts/KernelDriverBinding.md) — LWN 2026-12-03의 메커니즘·운영 경계
+- [Syscall Dispatch Hardening](concepts/SyscallDispatchHardening.md) — LWN 2026-12-03의 메커니즘·운영 경계
 - [Capability–Action Transfer Analysis](concepts/CapabilityActionTransferAnalysis.md) — measurement·association·intervention·outcome의 증거 단계 분리
 - [C++ Contracts](concepts/CxxContracts.md) — pre/postcondition·검사 정책·표준화의 구현 경험
 - [Futex](concepts/Futex.md) — user/kernel 동기화·fairness·PING proxy execution 제안

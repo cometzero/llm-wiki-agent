@@ -2,8 +2,8 @@
 title: "Fedora"
 type: entity
 tags: [linux-distribution, red-hat]
-sources: [lwn-weekly-edition-2026-05-14-1071535]
-last_updated: 2026-05-22
+sources: [lwn-weekly-edition-2026-05-14-1071535, lwn-weekly-edition-2026-12-03-1108400]
+last_updated: 2026-12-11
 ---
 
 # Fedora Project
@@ -25,3 +25,9 @@ Fedora Council은 6대 0으로 승인했으나, Justin Wheeler가 막판에 반�
 
 ## Connection to [[RedHat]]
 Fedora는 Red Hat의 전략적 압력 아래 AI 친화 방향으로 이동하고 있으며, 이는 커뮤니티 자율성과 기업 후원의 긴장을 보여준다.
+
+## 2026-12: DNF4 Removal Conditions
+[[DNF5Migration]]은 Fedora 46 계획의 DNF4·modularity 제거와 build/release 역의존성 porting을 구분한다. FESCo의 조건부 승인은 기존 tool과 script의 migration 완료를 요구하며 배포 완료를 뜻하지 않는다.
+
+출처: [[lwn-weekly-edition-2026-12-03-1108400]].
+
