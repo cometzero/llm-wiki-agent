@@ -1,0 +1,42 @@
+{
+  "paper_id": "2612.22746",
+  "date_kst": "2026-12-16",
+  "wiki_content_pages_checked": 3295,
+  "missing_index_paths": [],
+  "raw_source_checks": [
+    {
+      "path": "raw/Robotics/HuggingFaceWeeklyPapers/2026-W51/rewam-2612-22746/paper-ko.md",
+      "bytes": 52782,
+      "source_hash": "ffe4739bf35887e9"
+    },
+    {
+      "path": "raw/Robotics/HuggingFaceWeeklyPapers/2026-W51/rewam-2612-22746/analysis.md",
+      "bytes": 9795,
+      "source_hash": "3c7110ceb98277dc"
+    },
+    {
+      "path": "raw/Robotics/HuggingFaceWeeklyPapers/2026-W51/rewam-2612-22746/references.md",
+      "bytes": 8163,
+      "source_hash": "f4cf921262bad600"
+    },
+    {
+      "path": "raw/Robotics/HuggingFaceWeeklyPapers/2026-W51/rewam-2612-22746/learning.md",
+      "bytes": 11685,
+      "source_hash": "37a817fdb09fe7ea"
+    }
+  ],
+  "verified_figure_assets": 14,
+  "numbered_figures": 13,
+  "numbered_tables": 28,
+  "original_bibliography": 81,
+  "selected_references": 9,
+  "executed_educational_blocks": 2,
+  "graph_nodes": 3296,
+  "graph_edges": 11181,
+  "ingest": "manual materialization after NVIDIA EOL HTTP 410 and one Codex fallback found CLI absent",
+  "graph_mode": "no-infer after bounded 35s normal attempt with repeated HTTP 410",
+  "limitations": [
+    "selected appendices only; Appendix D extended prose not fully translated",
+    "no policy training, simulator rollout, real-vehicle or NPU reproduction"
+  ]
+}

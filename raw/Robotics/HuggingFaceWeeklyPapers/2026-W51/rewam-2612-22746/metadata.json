@@ -1,0 +1,216 @@
+{
+  "rank": 74,
+  "id": "2612.22746",
+  "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+  "authors": [
+    "Dongxu Wei",
+    "Minqing Huang",
+    "Tingguang Zhou",
+    "Hangning Zhou",
+    "Feiyang Tan",
+    "Mu Yang",
+    "Peidong Liu"
+  ],
+  "summary": "World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear. We propose ReWAM, a unified framework for studying how world representations shape planning. Under a common architecture, ReWAM instantiates inverse dynamics model, world model, and world-action model across nine representations spanning VAE latents, visual foundation features, and driving-specific BEV features, while making even implicit foundation latents visually inspectable as videos. We evaluate these models progressively through action recovery, appearance-agnostic world-action consistency, and planning, revealing aligned representation trends and an advantage for visual foundation representations. Within the same framework, we further compare world-action interaction paradigms and introduce a new method that directs world-prediction supervision to action generation during training while retaining action-only inference. ReWAM achieves strong planning performance, reaching 91.6 PDMS on navtest and 39.3 EPDMS on navhard. Its efficient variant retains 91.6 PDMS on navtest at 59 ms, 3.6x faster than inference with future-world generation.",
+  "ai_summary": "ReWAM provides a unified framework for analyzing how diverse world representations influence autonomous driving planning, compares world-action interaction paradigms, and introduces a training strategy that improves planning while allowing fast action-only inference.",
+  "ai_keywords": [
+    "World-action models (WAMs)",
+    "world representations",
+    "inverse dynamics model",
+    "world model",
+    "world-action model",
+    "VAE latents",
+    "visual foundation features",
+    "BEV features",
+    "foundation latents",
+    "action recovery",
+    "appearance-agnostic world-action consistency",
+    "world-action interaction paradigms",
+    "world-prediction supervision",
+    "action generation",
+    "action-only inference",
+    "future-world generation",
+    "visual foundation representations",
+    "PDMS",
+    "EPDMS"
+  ],
+  "upvotes": 2,
+  "score": 19,
+  "matched_terms": [
+    "autonomous driving",
+    "driving",
+    "bev",
+    "planning"
+  ],
+  "hf_url": "https://huggingface.co/papers/2612.22746",
+  "arxiv_abs_url": "https://arxiv.org/abs/2612.22746",
+  "arxiv_pdf_url": "https://arxiv.org/pdf/2612.22746",
+  "arxiv_html_url": "https://arxiv.org/html/2612.22746",
+  "project_page": "https://wswdx.github.io/ReWAM",
+  "github_repo": "https://github.com/AFARI-Research/ReWAM",
+  "week": "2026-W51",
+  "week_url": "https://huggingface.co/papers/week/2026-W51",
+  "ingested_at_kst": "2026-12-16",
+  "version": "v1",
+  "publication_date": "2026-12-14",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "selected_reason": "Current-week candidate directly studies AD world-action planning, representation comparison and action-only inference; distinct ID/title absent from raw and wiki before generation.",
+  "figure_assets": [
+    {
+      "file": "teaser.png",
+      "url": "https://arxiv.org/html/2612.22746v1/teaser.png",
+      "figure": "S0.F1",
+      "caption": "Figure 1: Overview of ReWAM. ReWAM provides a unified framework for analyzing how world representations and world-action interaction shape planning. (a) A shared architecture instantiates inverse dynamics model (IDM), world model (WM), and world-action model (WAM) across diverse representations, with video decoding for even implicit latents and appearance-agnostic WM evaluation. (b) Cross-representation analysis reveals aligned trends in action recovery (IDM), world-action consistency (WM), and planning (WAM). (c) Controlled interaction comparisons motivate a new method to direct world supervision to action generation and retain fast action-only inference.",
+      "dimensions": [
+        975,
+        434
+      ],
+      "sha256": "1c103e5e434575efc07b1435ba0b43ac508238ffc9c0d1bcd97ecd085827a125",
+      "bytes": 136721
+    },
+    {
+      "file": "framework.png",
+      "url": "https://arxiv.org/html/2612.22746v1/framework.png",
+      "figure": "S2.F2",
+      "caption": "Figure 2: The ReWAM framework. Different clean conditions, prediction targets, and attention masks instantiate (a) IDM, (b) action-conditioned WM, and (c) WAM within a common architecture. Historical actions, ego states, and driving commands supplied to the WM and WAM are omitted for clarity. (d) RAE decoder maps implicit world representations to video frames for visual inspection.",
+      "dimensions": [
+        867,
+        492
+      ],
+      "sha256": "e1a87c2f8070864ea098196bed2ba708c29463162829b7e7f76547ac0855a470",
+      "bytes": 115049
+    },
+    {
+      "file": "idm_wm_overall.svg",
+      "url": "https://arxiv.org/html/2612.22746v1/idm_wm_overall.svg",
+      "figure": "S2.F3",
+      "caption": "Figure 3: IDM and WM across representations. (a) IDM action recovery. (b) appearance-agnostic WM evaluation via world-action consistency. Colors and markers show representation families.",
+      "sha256": "f3760aecb04b222d0ac6c8cbb5fecf38573e79ab356c45e01481c38f40d638a8",
+      "bytes": 90905
+    },
+    {
+      "file": "wm_eval.png",
+      "url": "https://arxiv.org/html/2612.22746v1/wm_eval.png",
+      "figure": "S2.F4",
+      "caption": "Figure 4: Appearance-agnostic WM evaluation via world-action consistency.",
+      "dimensions": [
+        821,
+        162
+      ],
+      "sha256": "8f4fc22d9b734d0badbbed75121d3b6cd6312ebf7ece44eabbf77ce2afa0226a",
+      "bytes": 34856
+    },
+    {
+      "file": "representation_correlations.svg",
+      "url": "https://arxiv.org/html/2612.22746v1/representation_correlations.svg",
+      "figure": "S2.F5",
+      "caption": "Figure 5: Cross-representation relationships among IDM, WM, and WAM. Colors and markers denote representation families, dashed lines show least-squares fits, and inset values report Pearson correlation r r . Lower is better for IDM/WM errors, while higher is better for WAM EPDMS.",
+      "sha256": "573e5c0b50178dbd8fb2e0f9a5bed01d613ac9e2e5e609f3703380b73ac93b2b",
+      "bytes": 128963
+    },
+    {
+      "file": "wa_consistency.png",
+      "url": "https://arxiv.org/html/2612.22746v1/wa_consistency.png",
+      "figure": "S4.F6",
+      "caption": "Figure 6: World-action consistency across WAMs. Predicted (solid) and ground-truth (dashed) trajectories are projected onto the current frame and shown in BEV alongside generated future frames.",
+      "dimensions": [
+        658,
+        269
+      ],
+      "sha256": "454fffc0bf48a18c7bae1121616cb5bc0b6bef5d9cf68a4949419789b0d44398",
+      "bytes": 297367
+    },
+    {
+      "file": "long_video.png",
+      "url": "https://arxiv.org/html/2612.22746v1/long_video.png",
+      "figure": "S4.F7",
+      "caption": "Figure 7: Long-horizon world model generation. Autoregressive video rollouts from 1 s to 1 min given the same observed history. Our ReWAM decodes predicted DINOv3 latents into video frames.",
+      "dimensions": [
+        1331,
+        608
+      ],
+      "sha256": "afe84f6f9544875209f8ce03175c94d77e8b7cf5154de80ce8af5a8d21fdb84a",
+      "bytes": 1508483
+    },
+    {
+      "file": "eti.svg",
+      "url": "https://arxiv.org/html/2612.22746v1/eti.svg",
+      "figure": "A1.F8",
+      "caption": "Figure 8: Training paths of ETI-sync and ETI-cache. (a) ETI-sync passes noisy action tokens directly to the world expert. (b) ETI-cache rolls out clean action tokens, and caches their layerwise K/V for world denoising. Both variants use action-only planning inference.",
+      "sha256": "08656090fa1e118b0be9b4b4e8e6e37f33484e5cd7f4b3668150752c742218fb",
+      "bytes": 87491
+    },
+    {
+      "file": "representation_correlations_shared.svg",
+      "url": "https://arxiv.org/html/2612.22746v1/representation_correlations_shared.svg",
+      "figure": "A2.F9",
+      "caption": "Figure 9: Cross-task relationships with a shared WM evaluator. Pairwise comparisons of IDM Overall error, shared-IDM WM Overall error, and WAM navhard EPDMS across eight representations. Dashed lines show least-squares fits, and insets report Pearson correlation r r .",
+      "sha256": "dbdc046364813c9f8faaa8fd9e7bdd4b182c496e2ea758f7bf04cf3cf09ecb8a",
+      "bytes": 122749
+    },
+    {
+      "file": "multi_seed_gen.png",
+      "url": "https://arxiv.org/html/2612.22746v1/multi_seed_gen.png",
+      "figure": "A3.F10",
+      "caption": "Figure 10: Future predictions at held-out Boston locations. Ground-truth futures and ReWAM predictions from the same observed history with different sampling noise seeds. Colored curves show the corresponding action trajectories.",
+      "dimensions": [
+        1600,
+        1359
+      ],
+      "sha256": "a664f573e62430287a44767e3b3a67f6814ea1774d93b6f1b29ce514364c8533",
+      "bytes": 4066946
+    },
+    {
+      "file": "4_case_3.png",
+      "url": "https://arxiv.org/html/2612.22746v1/4_case_3.png",
+      "figure": "A3.F11",
+      "caption": "Figure 11: More world-action consistency cases. Predicted (solid) and ground-truth (dashed) trajectories are projected onto the current frame and shown in BEV alongside generated future frames.",
+      "dimensions": [
+        660,
+        337
+      ],
+      "sha256": "4e7b655f40df7a362f157e93bca6efbe525ae1825f970142c0345fc2143f44ef",
+      "bytes": 422467
+    },
+    {
+      "file": "4_case_2.png",
+      "url": "https://arxiv.org/html/2612.22746v1/4_case_2.png",
+      "figure": "A3.F11",
+      "caption": "Figure 11: More world-action consistency cases. Predicted (solid) and ground-truth (dashed) trajectories are projected onto the current frame and shown in BEV alongside generated future frames.",
+      "dimensions": [
+        660,
+        337
+      ],
+      "sha256": "b36da5f66f1ac3757a014d9f39e390f05e50fce5631d5632479c4f54ae6849a4",
+      "bytes": 354955
+    },
+    {
+      "file": "counterfactual.png",
+      "url": "https://arxiv.org/html/2612.22746v1/counterfactual.png",
+      "figure": "A3.F12",
+      "caption": "Figure 12: Counterfactual world-action rollouts. Alternative driving commands generate paired action trajectories and future frames from the same visual context.",
+      "dimensions": [
+        1491,
+        1096
+      ],
+      "sha256": "5a54a3804a427f079adfb0e7c614755af9259fc7ba25c6bf53c27829dc297599",
+      "bytes": 2948181
+    },
+    {
+      "file": "zero_shot.png",
+      "url": "https://arxiv.org/html/2612.22746v1/zero_shot.png",
+      "figure": "A3.F13",
+      "caption": "Figure 13: Zero-shot world-action rollouts. Ground-truth and generated futures with action trajectories on Bench2Drive (top) and nuScenes (bottom).",
+      "dimensions": [
+        1551,
+        975
+      ],
+      "sha256": "9e5087cda44c66d65dbbe3e5037ee54f9eff1dd237856780b8db7db9682abe14",
+      "bytes": 1681603
+    }
+  ],
+  "original_bibliography_count": 81,
+  "semantic_scholar_status": 404,
+  "coverage": "Korean main-text technical translation plus selected appendices A-C; complete original numbered table rows and figure captions retained. Appendix D extended prose not fully translated."
+}

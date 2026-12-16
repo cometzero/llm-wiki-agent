@@ -1652,3 +1652,11 @@ CC BY-SA feature translations 6; independent brief digests 16; footnotes 56; exa
 ## [2026-12-11] graph | Knowledge graph rebuilt
 
 3289 nodes, 11149 edges (11149 extracted, 0 inferred).
+
+## [2026-12-16] ingest | HF Weekly 2026-W51 ReWAM representation and action-only planning
+
+Selected arXiv:2612.22746 from the current-week candidates after exact ID and distinctive-title searches found no raw/wiki analysis. Added four Korean deliverables with CC BY 4.0 attribution, detailed main technical translation and selected A–C appendices, equations 1–8, 28 original numbered tables, 14 verified/hashed PNG/SVG assets from 13 figures, nine references from 81 original entries (Semantic Scholar 404), and two executed final-Markdown Python educational blocks. NVIDIA automatic ingest returned EOL HTTP 410; a single bounded Codex fallback found CLI absent. Manually materialized four exact nested-path/final-byte-hash sources, ReWAM entity and two concepts; indexed all additions and preserved older overview/multi-source pages. Distinguished IWE 214ms/39.3 from ETI-cache 59ms/37.8, open-loop/NAVSIM pseudo-simulation/HUGSIM closed-loop/generated latent rollouts, and author table-scoped best claims from existing EponaX evidence. No policy training, driving rollout, vehicle safety or NPU benchmark reproduced. Normal semantic graph attempt bounded at 35 seconds after repeated HTTP 410; deterministic --no-infer fallback used.
+
+## [2026-12-16] graph | Knowledge graph rebuilt
+
+3296 nodes, 11181 edges (11181 extracted, 0 inferred).

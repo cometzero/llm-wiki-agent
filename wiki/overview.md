@@ -1,5 +1,11 @@
 # Wiki Overview
 
+## 2026-W51: Action-Consistent Representation과 Training-Only World Supervision
+- [[ReWAM]]는 아홉 representation을 공통 IDM/WM/WAM에서 독립 학습해 비교한다. [[WorldActionConsistency]]는 생성 latent를 frozen IDM으로 읽어 condition action과 대조하므로 decoder 의존은 줄지만 WM·IDM 오차가 함께 반영된다. Shared-IDM 및 ViT-B/token control을 통해 family 경향을 보강한다.
+- [[ExecuteThenImagine]]은 world가 action을 참조하도록 dependency를 뒤집어 world loss가 action expert에 전달되게 하고, 추론은 action-only로 한다. ETI-cache의 A100 59ms·navhard 37.8과 IWE의 214ms·39.3을 합치지 않는다. [[OSWAM]]의 step reduction·[[EponaX]]의 trajectory refinement와 다른 축이다.
+- NAVSIM pseudo-simulation·nuScenes/Bench2Drive open-loop·HUGSIM 436-scenario simulator closed-loop·1분 generated rollout은 다른 protocol이다. 실차·NPU·formal safety 재현은 없다. ReWAM의 best는 원문 비교표 범위이며 기존 EponaX의 더 높은 보고값을 무시해 최신 전 분야 최고로 확장하지 않는다.
+- CC BY 4.0 본문 기술 번역·선별 부록 A–C·수식 1–8·표 28개·검증한 PNG/SVG asset 14개·핵심 참고문헌 9편·실행 검증한 교육 Python 두 block을 추가했다. NVIDIA EOL/Codex CLI 부재로 네 source를 exact-path/hash로 수동 materialize했고 기존 corpus synthesis는 유지했다.
+
 ## 2026-12-03 LWN Weekly: Control-Flow, State Precision, and Migration Contracts
 - [[SyscallDispatchHardening]]과 [[KernelDriverBinding]]은 보안 표식·계측·진단 정책이 정상 실행·가상화 경로와 함께 검증되어야 함을 보여 준다. taint와 감염을 동일시하지 않으며 제안·revert·배포 상태를 구분한다.
 - [[BPFStateSetVerification]]은 상태 집합·join으로 path explosion을 줄이되 관계 정밀도를 잃을 수 있다. [[DNF5Migration]]과 [[AgamaInstaller]]의 전환도 단순한 새 command/UI보다 역의존성·재현성·자원 요구·유지보수 완료 조건이 중요하다.
