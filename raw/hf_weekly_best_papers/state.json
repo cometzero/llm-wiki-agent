@@ -48,9 +48,33 @@
     "2611.21607",
     "2611.30989",
     "2611.35081",
-    "2612.05699"
+    "2612.05699",
+    "2612.22746"
   ],
   "runs": [
+    {
+      "date_kst": "2026-12-16 09:40:37 KST",
+      "week": "2026-W51",
+      "selected_paper_ids": ["2612.22746"],
+      "papers": [
+        {
+          "id": "2612.22746",
+          "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+          "week": "2026-W51",
+          "category": "raw/Robotics/HuggingFaceWeeklyPapers",
+          "raw_dir": "raw/Robotics/HuggingFaceWeeklyPapers/2026-W51/rewam-2612-22746"
+        }
+      ],
+      "raw_paths": [
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W51/rewam-2612-22746/paper-ko.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W51/rewam-2612-22746/analysis.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W51/rewam-2612-22746/references.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W51/rewam-2612-22746/learning.md"
+      ],
+      "commit_hash": "12521df9ef45f4fc12e35aa2ca46992f33b1671d",
+      "notes": "Current-week direct autonomous-driving representation/world-action-planning candidate selected after exact ID and distinctive-title searches found no existing raw/wiki analysis. Four CC BY 4.0 Korean deliverables: detailed main technical-section translation and selected appendices A-C, equations 1-8, all 28 numbered original tables, 14 verified/hashed PNG/SVG assets from 13 figures, nine references selected from 81 bibliography entries after Semantic Scholar HTTP 404. Two final-Markdown educational Python blocks passed. Four exact nested-path/final-byte-hash source pages plus ReWAM entity and two concepts; independent exact-path audit checked 3295 content pages with zero missing, and global wikilink validation passed. Content push read back from exact origin/personal hash before this state update. Existing state IDs and run history preserved.",
+      "limitations": "Selected technical-section and appendix translation is not a complete sentence-by-sentence paper replacement; extended Appendix D prose omitted. NVIDIA ingest returned EOL HTTP 410 and one bounded Codex fallback found CLI absent; source pages manually materialized. Normal semantic graph bounded at 35 seconds after repeated HTTP 410, deterministic --no-infer rebuilt 3296 nodes/11181 extracted edges; networkx unavailable. No policy training, simulator rollout, real-vehicle safety or NPU benchmark reproduced. IWE 214ms/39.3 and ETI-cache 59ms/37.8 are distinct configurations. Author table-scoped best claims not expanded to current global SOTA in light of existing EponaX reports."
+    },
     {
       "date_kst": "2026-12-09 09:40:25 KST",
       "week": "2026-W50",
