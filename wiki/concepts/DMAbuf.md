@@ -2,8 +2,8 @@
 title: "DMA-buf"
 type: concept
 tags: [kernel, io, memory-sharing]
-sources: [lwn-weekly-edition-2026-05-14-1071535]
-last_updated: 2026-05-22
+sources: [lwn-weekly-edition-2026-05-14-1071535, lwn-weekly-edition-2026-12-10-1111140]
+last_updated: 2026-12-18
 ---
 
 # DMA-buf
@@ -26,6 +26,9 @@ Pavel Begunkov가 Keith Busch의 2022년 작업을 확장하여 dma-buf를 `io_u
 - scatterlist 의존성
 - IOMMU 슬롯 자원 고갈 가능성 (권한/capability 필요)
 - 파일시스템 지원 방식 미정
+
+## Scatterlist 전환 RFC (2026-12-10 기록)
+[[ScatterlistReplacement]]는 CPU 물리 범위의 `dma_shared_buf`와 장치 측 `dma_addr_list`를 분리해 `struct page` 없는 device memory도 표현하려는 제안이다. 호환 변환의 `page_link`는 0이므로 page 정보에 의존하는 기존 driver의 수정이 필요하다. 이 RFC의 효과를 위 io_uring 사례의 성능 수치와 혼합하지 않으며, 주소 표현의 분리가 buffer 수명 관리·mapping 동기화나 보안 격리 자체를 보장하지는 않는다. [[lwn-weekly-edition-2026-12-10-1111140]]에 근거한다.
 
 ## Related Pages
 - [[IOUring]]

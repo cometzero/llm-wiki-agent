@@ -1660,3 +1660,11 @@ Selected arXiv:2612.22746 from the current-week candidates after exact ID and di
 ## [2026-12-16] graph | Knowledge graph rebuilt
 
 3296 nodes, 11181 edges (11181 extracted, 0 inferred).
+
+
+## [2026-12-18] ingest | LWN Weekly 2026-12-10
+CC BY-SA 특집 5편·단신 독자 요약 8개·40 footnotes·보안 1,204행·공지 76개를 보존. NVIDIA EOL 및 Codex CLI 부재 뒤 source와 support 5개를 exact source_file/SHA-256로 수동 materialize. 기존 overview 유지.
+
+## [2026-12-18] graph | Knowledge graph rebuilt
+
+3302 nodes, 11209 edges (11209 extracted, 0 inferred).

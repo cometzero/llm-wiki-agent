@@ -4,6 +4,7 @@
 - [Overview](overview.md) — living synthesis
 
 ## Sources
+- [LWN Weekly 2026-12-10 한국어 기술 리포트](sources/lwn-weekly-edition-2026-12-10-1111140.md) — 특집 5편·단신 8개·각주 40개·보안 1,204행·공지 76개
 - [ReWAM 한국어 기술 번역](sources/rewam-2612-22746-paper-ko.md) — CC BY 4.0 본문·선별 부록·수식 1–8·표 1–28·figure asset 14개
 - [ReWAM 분석](sources/rewam-2612-22746-analysis.md) — representation·world/action gradient·protocol·latency/safety 경계
 - [ReWAM 핵심 참고문헌 9편](sources/rewam-2612-22746-references.md) — Semantic Scholar 404, 원문 81개에서 선별
@@ -408,6 +409,7 @@
 - [Object-Centric Residual RL Korean Technical Translation](sources/object-centric-residual-rl-vla-enhancement-2606-18953-paper-ko.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 - [Qwen-RobotNav Korean Technical Translation](sources/qwen-robotnav-2606-18112-paper-ko.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 ## Entities
+- [Publii](entities/Publii.md) — LWN 2026-12-10의 mechanism·운영 경계
 - [ReWAM](entities/ReWAM.md) — 아홉 representation의 IDM/WM/WAM 비교와 action-only ETI
 - [Agama Installer](entities/AgamaInstaller.md) — LWN 2026-12-03의 메커니즘·운영 경계
 - [VLM-VLA Capability Transfer Study](entities/VLMVLACapabilityTransfer.md) — manipulation 능력 점수·adapted VLA·counterfactual feature 연결
@@ -969,6 +971,10 @@
 - [Nvidia Robotics](entities/NvidiaRobotics.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 - [Qwen-RobotNav](entities/QwenRobotNav.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 ## Concepts
+- [Hierarchical Bandwidth Server](concepts/HierarchicalBandwidthServer.md) — LWN 2026-12-10의 mechanism·운영 경계
+- [Scatterlist Replacement](concepts/ScatterlistReplacement.md) — LWN 2026-12-10의 mechanism·운영 경계
+- [APT Repository Migration](concepts/APTRepositoryMigration.md) — LWN 2026-12-10의 mechanism·운영 경계
+- [Varlink System Management](concepts/VarlinkSystemManagement.md) — LWN 2026-12-10의 mechanism·운영 경계
 - [World-Action Consistency](concepts/WorldActionConsistency.md) — future latent에서 복원한 action과 condition action을 비교
 - [Execute-Then-Imagine](concepts/ExecuteThenImagine.md) — training-only world loss를 action expert에 전달하는 비대칭 dependency
 - [DNF5 Migration](concepts/DNF5Migration.md) — LWN 2026-12-03의 메커니즘·운영 경계

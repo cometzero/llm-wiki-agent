@@ -1,5 +1,11 @@
 # Wiki Overview
 
+## 2026-12-10 LWN Weekly: Representation과 Execution Contract
+- [[VarlinkSystemManagement]]와 [[APTRepositoryMigration]]은 API·format 정리가 transport·호환성 이상의 identity·authorization·migration 계약을 요구함을 보여 준다.
+- [[ScatterlistReplacement]]는 CPU 물리 범위와 장치 DMA 주소를 분리하고, [[HierarchicalBandwidthServer]]는 CPU affinity와 group 예산 사이의 실행 보장을 명시한다. 단순한 표현은 lifecycle·admission·latency 검증을 대체하지 않는다.
+- [[Publii]]는 local editing·static build·deployment를 분리한다. 공개 runtime 축소에도 credential·supply chain·source backup 책임이 남는다.
+- [[lwn-weekly-edition-2026-12-10-1111140]]은 CC BY-SA 특집 5편 전체 번역·단신 독자 요약 8개·해설 40개·원문 그림 URL 3개·보안 1,204행·공지/patch 76개와 행사 표를 보존한다. 발행 당시 제안을 현재 병합·보안 보증으로 해석하지 않는다.
+
 ## 2026-W51: Action-Consistent Representation과 Training-Only World Supervision
 - [[ReWAM]]는 아홉 representation을 공통 IDM/WM/WAM에서 독립 학습해 비교한다. [[WorldActionConsistency]]는 생성 latent를 frozen IDM으로 읽어 condition action과 대조하므로 decoder 의존은 줄지만 WM·IDM 오차가 함께 반영된다. Shared-IDM 및 ViT-B/token control을 통해 family 경향을 보강한다.
 - [[ExecuteThenImagine]]은 world가 action을 참조하도록 dependency를 뒤집어 world loss가 action expert에 전달되게 하고, 추론은 action-only로 한다. ETI-cache의 A100 59ms·navhard 37.8과 IWE의 214ms·39.3을 합치지 않는다. [[OSWAM]]의 step reduction·[[EponaX]]의 trajectory refinement와 다른 축이다.
