@@ -1,5 +1,11 @@
 # Wiki Overview
 
+## 2026-W52: Calibrated Geometry와 Event-Bounded Native Robot Use
+- [[NativeRUA]]는 semantic 2D pointing과 learned object-relative offset 사이의 metric 3D를 analytic geometry로 계산한다. [[CalibratedActionAnchoring]]은 correct correspondence·calibration·visibility·reachability 조건에서 layout·initial pose coupling을 줄이며 policy success를 무조건 보증하지 않는다.
+- [[EventBoundedRobotExecution]]은 subgoal cell을 completion·contact·slip에서 끊고 fresh receipt를 state-version memory와 연결한다. Persistent static landmark와 stale moved-object estimate를 구분하며 recovery mask는 실패 evidence를 남기되 failed-action imitation을 억제한다.
+- RoboDojo 51.3%, clean-trained RoboTwin randomized 55.6%, LIBERO 세 benchmark mean 84.4%는 저자 보고다. Shared CPT 뒤 benchmark별 weights이며 simulation reasoning 중 physics pause 조건이 있다. RTX 5090 mixed FP4/FP8 0.75s/call·SR 92.8% latency track을 main BF16 결과와 혼합하지 않는다. Physical dual-arm은 qualitative demonstration이며 차량·NPU·formal safety 실증은 없다.
+- CC BY 4.0 본문 기술 중심 번역·선별 부록 C–F·핵심 수식 1–4·원문 표 12개·검증한 PNG/SVG asset 7개·참고문헌 10편과 실행한 교육 Python 두 block을 추가했다. Figure 1 PNG는 truncation으로 링크만 남겼다. NVIDIA EOL·Codex CLI 부재로 네 source를 exact-path/hash로 수동 materialize했으며 기존 corpus synthesis는 유지한다.
+
 ## 2026-12-10 LWN Weekly: Representation과 Execution Contract
 - [[VarlinkSystemManagement]]와 [[APTRepositoryMigration]]은 API·format 정리가 transport·호환성 이상의 identity·authorization·migration 계약을 요구함을 보여 준다.
 - [[ScatterlistReplacement]]는 CPU 물리 범위와 장치 DMA 주소를 분리하고, [[HierarchicalBandwidthServer]]는 CPU affinity와 group 예산 사이의 실행 보장을 명시한다. 단순한 표현은 lifecycle·admission·latency 검증을 대체하지 않는다.

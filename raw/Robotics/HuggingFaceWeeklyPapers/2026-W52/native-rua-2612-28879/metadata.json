@@ -1,0 +1,1074 @@
+{
+  "id": "2612.28879",
+  "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+  "version": "2612.28879v1",
+  "license": "CC BY 4.0",
+  "html_url": "https://arxiv.org/html/2612.28879",
+  "authors": [
+    "Wang, Zidong",
+    "Wang, Bolun",
+    "Wang, Zile",
+    "Qian, Runjia",
+    "Chen, Guanjie",
+    "Xie, Fan",
+    "Tang, Xiaoyang",
+    "Li, Yaokun",
+    "Zhou, Yuhan",
+    "Lai, Xingyu",
+    "Lu, Zeyu",
+    "Xue, Xiangyuan",
+    "Wu, Fan",
+    "Li, Yunyi",
+    "Liu, Zexiang",
+    "Kang, Fei",
+    "An, Mengyin",
+    "Wang, Yaohui",
+    "Ouyang, Wanli",
+    "Liu, Yang",
+    "Li, Yangguang"
+  ],
+  "figures": [
+    {
+      "file": "figures/fig_framework.png",
+      "url": "https://arxiv.org/html/2612.28879v1/fig_framework.png",
+      "caption": "Figure 2 : Overview of Native-RUA. (a) Closed-loop runtime (§ 3.1 – 3.2 ): the example Python cell triangulates a 3D anchor from matching head and wrist pixels, sets grasp and lift waypoints relative to that anchor, and lifts only after confirming the grasp. Guarded execution returns fresh RGB views and a receipt for the next turn. (b) Data curation and training (§ 3.3 – 3.4 ): curated trajectories feed continual pre-training, supervised fine-tuning, and recursive improvement that alternates guarded online RL with SFT on self-generated rollouts.",
+      "bytes": 226993,
+      "sha256": "23d2fc54fecdc23ed53b55f6c3931a84bf881f527800f2e6d6e3d7d5962fc692",
+      "size": [
+        761,
+        444
+      ]
+    },
+    {
+      "file": "figures/fig_inference_speed.svg",
+      "url": "https://arxiv.org/html/2612.28879v1/fig_inference_speed.svg",
+      "caption": "Figure 3 : Single-instance closed-loop inference speed of Native-RUA-9B on one RTX 5090. (a) Wall-clock duration across 345 LIBERO episodes solved by all configurations ( T = 1.0 T=1.0 ), decomposed into VLM inference and simulated robot execution. (b) Single-stream decode throughput (tok/s, left axis) across 174 stratified requests and pooled success rate (SR, right axis) over 3 × 400 = 1,200 3\\times 400=1{,}200 held-out LIBERO episodes (Appendix A.2 ). The accelerated tiers achieve 92.8%–93.6% success, uncached single-stream BF16 achieves 94.6%, and the default batched engine achieves 94.5% at 265.2 tok/s.",
+      "bytes": 184830,
+      "sha256": "88fa763bdcc94a356200962a51c033e5bcf5e4f2c8299ed33af4033830073e3f",
+      "size": null
+    },
+    {
+      "file": "figures/fig_real_demos.png",
+      "url": "https://arxiv.org/html/2612.28879v1/fig_real_demos.png",
+      "caption": "Figure 4 : Physical dual-arm demonstrations on Tianji Marvin M6 (head-camera RGB keyframes). Each task displays eight chronological keyframes arranged in two rows of four alongside its task prompt; top-right insets in (a) (frames 4, 6, and 8) magnify the rectified paper canvas from the right-wrist camera.",
+      "bytes": 1172686,
+      "sha256": "db89c7637b0313d5ac6ff6075e2a9af8f02c8ee354d39820f7dc5104f758ded6",
+      "size": [
+        760,
+        1042
+      ]
+    },
+    {
+      "file": "figures/fig_ablation_grounding.svg",
+      "url": "https://arxiv.org/html/2612.28879v1/fig_ablation_grounding.svg",
+      "caption": "Figure 5 : Factorized 3D spatial grounding (§ 3.2 , Eq. 1 ). (a) Hardcoded pixel-color (HSV) thresholds (SFT and online GRPO) versus factorized 3D SFT. (b) Geometric progression from single-view planar intersection to gridded multi-view 3D triangulation.",
+      "bytes": 187373,
+      "sha256": "15632bfa69b59403558d1947ce95511f99809b9382bcd8fdfc414478e1af2655",
+      "size": null
+    },
+    {
+      "file": "figures/fig_ablation_trajectory.svg",
+      "url": "https://arxiv.org/html/2612.28879v1/fig_ablation_trajectory.svg",
+      "caption": "Figure 6 : Object-relative 3D trajectory modeling (§ 3.2 , Eq. 2 ). (a) SFT with absolute workspace poses versus object-relative offsets. (b) Generalization across spatial rearrangement and initial arm-posture shifts.",
+      "bytes": 165247,
+      "sha256": "c9629a1e3c1b1bfbea14165e3ad3270005bf5b504a36844704055bf651656d37",
+      "size": null
+    },
+    {
+      "file": "figures/fig_ablation_runtime.svg",
+      "url": "https://arxiv.org/html/2612.28879v1/fig_ablation_runtime.svg",
+      "caption": "Figure 7 : Event-bounded execution and episodic memory (§ 3.2 ). (a) Success rate paired with maximum prompt tokens and mean turns across runtime variants. (b) Single-stage versus multi-stage retention across the four LIBERO suites.",
+      "bytes": 199455,
+      "sha256": "31cd1176da2c8c7c3e2d18e71836b4f3785a1b7ad0726907f9bd74c01a47ccee",
+      "size": null
+    },
+    {
+      "file": "figures/fig_ablation_rl.svg",
+      "url": "https://arxiv.org/html/2612.28879v1/fig_ablation_rl.svg",
+      "caption": "Figure 10 : Stage 3 recursive improvement (§ 3.4 , Eq. 4 ). (a) Multi-round progression across LIBERO from the pre-consolidation SFT checkpoint (74.6% average, RTX 5090 evaluation track) versus online GRPO on HSV code. (b) Controlled guardrails ablation on the fixed 64 × \\times A800 setup comparing unguarded episode GRPO, 6.4k Stage 2 SFT (75.2%), and guarded RL (83.9%; Appendix B ).",
+      "bytes": 177658,
+      "sha256": "7966060e341596c4df1f3d4de86c3808f2b2a9bd36b55641bd415371d18648f4",
+      "size": null
+    }
+  ],
+  "tables": [
+    {
+      "id": "S1.T1",
+      "caption": "Table 1 : Comparison across evolutionary stages of embodied intelligence. Symbols denote satisfied ( ), partial ( ), or unsatisfied ( ) at deployment.\n“Metric 3D Grounding” denotes explicit calibrated 3D measurement and spatial calculation; “Internal Perception” denotes operating without external segmentation models ( e.g., SAM 3, Molmo2) or frozen low-level policies; “General Skills Only” denotes operating solely from task-agnostic calibrated robot primitives and task instructions without per-task compiled scripts or handcrafted task-specific skill recipes; “Weight Internalized” denotes end-to-end learning of perception and control within a single model’s parameters.",
+      "rows": [
+        "Paradigm | Action Space | Online Reasoning | Metric 3D Grounding | Internal Perception | General Skills Only | Weight Internalized",
+        "Online",
+        "Reasoning",
+        "Metric 3D",
+        "Grounding",
+        "Internal",
+        "Perception",
+        "General",
+        "Skills Only",
+        "Weight",
+        "Internalized",
+        "Stage 1: Pre-Agentic Embodied Policies (§ 2.1 )",
+        "VLA Models [ 47 , 75 , 5 ] | Action chunks |  |  |  |  |",
+        "WAM Policies [ 110 , 100 , 89 ] | Video + action |  |  |  |  |",
+        "Stage 2: Design-Driven Agent Frameworks (§ 2.2 )",
+        "Policy Orchestration [ 2 , 85 , 119 ] | Policy calls |  |  |  |  |",
+        "Offline Code Synthesis [ 37 , 67 , 12 ] | Offline scripts |  |  |  |  |",
+        "Online RUA Frameworks [ 59 , 23 , 112 ] | Interactive code |  |  |  |  |",
+        "Stage 3: Data-Driven Native Agent Models (§ 2.3 )",
+        "Direct-Action Models [ 49 , 30 , 93 ] | Atomic actions |  |  |  |  |",
+        "\\star Native-RUA (Ours) | Interactive code |  |  |  |  |"
+      ]
+    },
+    {
+      "id": "S4.T2",
+      "caption": "Table 2 : Main results on RoboDojo across all 42 bimanual manipulation tasks. We report per-dimension success rates ( \\ruath SR, %) alongside both official unrounded task-level aggregate metrics [ 13 , 80 ] : the four-dimension average excluding Open ( \\ruath w/o Open, primary ranking metric of RoboDojo-Agent ) and the five-dimension average across all 42 tasks ( \\ruath All 5-Dim, primary ranking metric of RoboDojo-Sim ), each paired with partial-progress \\ruath Score (0–100).\nAll VLA, WAM, MolmoAct2, zero-shot DeepSeek-V4.1-Flash (552B MoE evaluated directly in our pure-RGB code interface), and Native-RUA entries follow the official 6,300-episode protocol (3 seeds \\times 42 tasks \\times 50 episodes). † Evaluated on 252 pure-RGB episodes in [ 112 ] ( GAP-Hybrid pairs Qwen3.8-Flash-Next with \\pi_{0.5} ). ‡ Evaluated over 540 episodes across all 54 task configurations in [ 93 ] .\nPer-seed Native-RUA-9B results appear in Appendix B.1 .",
+      "rows": [
+        "\\ruath Method | \\ruath Capability Dimensions (SR, %) | \\ruath Aggregate (SR % / Score)",
+        "\\ruath Gen. | \\ruath Prec. | \\ruath Long | \\ruath Mem. | \\ruath Open | \\ruath w/o Open | \\ruath All 5-Dim",
+        "Vision-Language-Action (VLA) Models (§ 2.1 )",
+        "\\pi_{0.5} (3B) [ 75 ] | 8.2 | 5.5 | 14.7 | 4.6 | 1.7 | 8.2 / 13.8 | 6.9 / 11.4",
+        "DM0.5 (4.7B) [ 116 ] | 11.0 | 16.8 | 19.5 | 47.4 | 2.1 | 23.7 / 30.5 | 19.3 / 24.9",
+        "WALL-OSS-1.0-lite (4B) [ 80 ] | 37.9 | 29.1 | 32.3 | 56.0 | 19.6 | 38.8 / 48.0 | 35.0 / 42.6",
+        "Era0 (5B) [ 80 ] | 41.7 | 36.1 | 39.7 | 56.3 | 19.2 | 43.4 / 49.8 | 38.6 / 43.8",
+        "World-Action Model (WAM) Policies (§ 2.1 )",
+        "SANA-Robot (4.5B) [ 121 ] | 21.1 | 28.7 | 28.8 | 52.3 | 4.6 | 32.7 / 41.6 | 27.1 / 34.3",
+        "VPP2 (14B) [ 31 ] | 29.5 | 35.2 | 37.0 | 55.6 | 4.1 | 39.3 / 47.9 | 32.3 / 39.3",
+        "Motubrain 2.0 (20B) [ 80 ] | 39.2 | 35.8 | 35.8 | 52.9 | 5.9 | 40.9 / 50.0 | 33.9 / 41.3",
+        "WorldScape Policy 2.5 [ 80 ] | 36.4 | 36.0 | 27.8 | 62.2 | 17.8 | 40.6 / 48.6 | 36.1 / 42.5",
+        "Logic-S0.5 [ 80 ] | 39.3 | 37.3 | 44.9 | 67.0 | 23.2 | 47.2 / 54.5 | 42.4 / 48.4",
+        "Design-Driven Agent Frameworks: Proprietary Frontier VLMs (§ 2.2 )",
+        "GPT-6 Astra ( RoboProbe ) [ 116 ] | 30.5 | 4.0 | 8.3 | 38.7 | 31.0 | 20.4 / 27.6 | 22.5 / 29.0",
+        "GPT-6 Astra ( uni-robot-agent ) † [ 112 ] | 31.9 | 20.8 | 39.6 | 80.6 | 60.4 | 43.2 / 49.2 | 46.7 / 51.9",
+        "Design-Driven Agent Frameworks: Open-Weight VLMs, Zero-Shot (§ 2.2 )",
+        "Qwen3.8-Flash-Next ( GAP-Hybrid ) † [ 112 ] | 13.9 | 8.3 | 18.8 | 16.7 | 22.9 | 14.4 / 20.3 | 16.1 / 21.0",
+        "Qwen3.8-Flash-Next ( uni-robot-agent ) † [ 112 ] | 18.1 | 2.1 | 6.3 | 52.8 | 45.8 | 19.8 / 27.6 | 25.0 / 31.4",
+        "DeepSeek-V4.1-Flash (Our Interface) [ 18 ] | 16.3 | 6.7 | 12.6 | 50.0 | 39.6 | 21.4 / 28.6 | 25.0 / 31.3",
+        "Data-Driven Direct-Action Models (§ 2.3 )",
+        "MolmoAct2 [ 49 , 80 ] | 4.7 | 4.5 | 7.0 | 4.6 | 4.4 | 5.2 / 10.1 | 5.0 / 9.0",
+        "PEAR (27B, 256k) ‡ [ 93 ] | – | – | – | – | – | – | 5.5 / –",
+        "Data-Driven Native Robot-Use Agent Models (§ 2.3 )",
+        "\\ruahighlight \\star Native-RUA-9B (Ours, 32k) | 41.6 | 66.5 | 46.8 | 56.6 | 44.8 | 52.9 / 61.7 | 51.3 / 59.8"
+      ]
+    },
+    {
+      "id": "S4.T3",
+      "caption": "Table 3 : Main comparison on RoboTwin 2.0 across all 50 bimanual tasks. All RoboTwin-trained methods, including Native-RUA-9B, are trained exclusively on clean scenes without any scene or visual domain randomization, and are evaluated on held-out clean scenes ( \\ruath Clean) and zero-shot domain-randomized scenes ( \\ruath Rand.) [ 14 , 81 ] .\nDesign-driven agent frameworks use external modules, including cuRobo [ 90 ] for motion planning, SAM 3 [ 10 ] for segmentation, GraspNet (Contact-GraspNet [ 91 ] ) for 6-DoF grasp generation, and Molmo2 [ 16 ] for visual pointing.",
+      "rows": [
+        "\\ruath Method | \\ruath Modality | \\ruath External Modules | \\ruath Success Rate (%)",
+        "\\ruath Clean | \\ruath Rand. | \\ruath Avg.",
+        "Vision-Language-Action (VLA) Models (Clean-Only Training, § 2.1 )",
+        "Xiaomi-Robotics-0 [ 9 , 81 ] | RGB | None | 62.9 | 18.2 | 40.5",
+        "EventVLA [ 105 , 81 ] | RGB | None | 65.6 | 15.7 | 40.7",
+        "ABot-M0 [ 107 , 81 ] | RGB | None | 57.4 | 30.4 | 43.9",
+        "\\pi_{0.5} [ 75 , 81 ] | RGB | None | 70.7 | 46.0 | 58.3",
+        "World-Action Model (WAM) Policies (Clean-Only Training, § 2.1 )",
+        "AHA-WAM [ 8 , 81 ] | RGB | None | 64.3 | 3.2 | 33.8",
+        "Fast-WAM [ 113 , 81 ] | RGB | None | 77.8 | 1.9 | 39.8",
+        "X-WAM [ 81 ] | RGB | None | 70.0 | 25.8 | 47.9",
+        "OLA-Geo [ 81 ] | RGB | None | 83.0 | 33.6 | 58.3",
+        "Design-Driven Agent Frameworks: Frontier APIs (§ 2.2 )",
+        "GPT-6 Astra ( RoboDawn , Zero-Shot) [ 29 ] | RGB | None | – | 53.2 | –",
+        "GPT-6 Astra ( PyRUA-Lean ) [ 87 , 53 ] | RGB-D | cuRobo | – | 68.8 | –",
+        "DeepSeek-V4.1-Flash ( ORA , 552B) [ 108 , 53 ] | RGB-D | SAM 3, GraspNet | – | 69.2 | –",
+        "Design-Driven Agent Frameworks & Post-Trained Harnesses: Open-Weight ( \\leq 27\\text{B} , § 2.2 )",
+        "Qwen3.5-27B ( LiteHarness , Zero-Shot) [ 53 ] | RGB-D | SAM 3, GraspNet | 33.2 | 29.6 | 31.4",
+        "CaPtain-4B (LIBERO \\to Zero-Shot) [ 20 ] | RGB-D | SAM 3, Molmo2 | – | 22.6 | –",
+        "RoboHarness-RL (9B, Clean-Only) [ 53 ] | RGB-D | SAM 3, GraspNet | 44.0 | 38.0 | 41.0",
+        "Data-Driven Direct-Action Models (§ 2.3 )",
+        "Qwen3.8-27B (Direct Primitives) [ 30 ] | RGB | None | – | 10.8 | –",
+        "nanoAstra-9B [ 30 ] | RGB | None | – | 17.8 | –",
+        "Data-Driven Native Robot-Use Agent Models (Clean-Only Training, § 2.3 )",
+        "\\ruahighlight \\star Native-RUA-9B (Ours) | RGB | None | 70.8 | 55.6 | 63.2"
+      ]
+    },
+    {
+      "id": "S4.T4",
+      "caption": "Table 4 : Main comparison across the LIBERO benchmark series (success rate, %). Unless noted ( † ), all trained methods, including Native-RUA-9B, train exclusively from standard LIBERO (following the 2,000-episode official convention; Appendix A.2 ) and are evaluated for out-of-distribution generalization on held-out four-axis LIBERO-PRO (7,900 episodes over 40/40/39/39 non-empty task variants for Native-RUA-9B, equal-weighted across the four axes; cited baselines follow their respective published protocols) and seven-axis LIBERO-Plus (10,030 episodes, official episode-weighted aggregate) [ 61 , 122 , 21 ] .\nBaseline results are compiled from [ 45 , 122 , 21 , 113 , 98 , 65 , 93 , 121 ] . † Trains a Qwen3.5-9B planner directly on perturbed LIBERO-PRO Task and Swap splits ( inits 11–44) over RGB-D and a frozen LIBERO-trained \\pi_{0.5} VLA [ 119 ] , reporting 800 Task + Swap LIBERO-PRO episodes ( inits 1–10) and 10,030 LIBERO-Plus episodes (28.5% on three-suite LIBERO-PRO in code-only CaP-X ) [ 65 ] .",
+      "rows": [
+        "\\ruath Method | \\ruath Size / \\ruath Ctx | \\ruath LIBERO (2,000 eps) | \\ruath LIBERO- \\ruath PRO (7.9k) | \\ruath LIBERO- \\ruath Plus (10k) | \\ruath 3-Bench \\ruath Avg.",
+        "\\ruath Size /",
+        "\\ruath Ctx",
+        "\\ruath LIBERO-",
+        "\\ruath PRO (7.9k)",
+        "\\ruath LIBERO-",
+        "\\ruath Plus (10k)",
+        "\\ruath 3-Bench",
+        "\\ruath Avg.",
+        "\\ruath Spatial | \\ruath Object | \\ruath Goal | \\ruath Long | \\ruath Avg. |  |  |",
+        "Vision-Language-Action (VLA) Models (§ 2.1 )",
+        "OpenVLA [ 47 ] | 7B | 84.7 | 88.4 | 79.2 | 53.7 | 76.5 | 47.6 | 15.6 | 46.6",
+        "OpenVLA-OFT [ 45 ] | 7B | 97.6 | 98.4 | 97.9 | 94.5 | 97.1 | 23.3 | 69.6 | 63.3",
+        "\\pi_{0} [ 6 ] | 3B | 96.8 | 98.8 | 95.8 | 85.2 | 94.2 | 45.3 | – | –",
+        "\\pi_{0.5} [ 75 ] | 3B | 98.8 | 98.2 | 98.0 | 92.4 | 96.9 | 53.3 | 85.7 | 78.6",
+        "World-Action Model (WAM) Policies (§ 2.1 )",
+        "Fast-WAM [ 113 , 98 ] | 6B | 98.2 | 100.0 | 97.0 | 95.2 | 97.6 | – | 51.5 | –",
+        "SANA-Robot [ 121 ] | 4.5B | – | – | – | – | – | 68.1 | 94.0 | –",
+        "Design-Driven Agent Frameworks & Post-Trained Harnesses (§ 2.2 )",
+        "GPT-6.1 Sol [ 93 ] | Prop. | 78.8 | 83.4 | 76.8 | 65.8 | 76.2 | – | – | –",
+        "GPT-6 Astra [ 71 , 93 ] | Prop. | 82.6 | 82.2 | 80.2 | 77.4 | 80.6 | – | – | –",
+        "AgenticRoboRL-9B † [ 65 ] | 9B | – | – | – | – | – | 71.0 | 72.2 | –",
+        "Data-Driven Direct-Action Models (§ 2.3 )",
+        "MolmoAct [ 49 , 121 ] | 7B | – | – | – | – | – | 41.2 | – | –",
+        "PEAR [ 93 ] | 27B / 256k | 85.8 | 97.0 | 61.4 | 53.2 | 74.4 | 62.1 | 62.2 | 66.2",
+        "Data-Driven Native Robot-Use Agent Models (§ 2.3 )",
+        "\\ruahighlight \\star Native-RUA-9B (Ours) | 9B / 32k | 95.4 | 99.2 | 95.8 | 92.6 | 95.8 | 74.2 | 83.3 | 84.4"
+      ]
+    },
+    {
+      "id": "A1.T5",
+      "caption": "Table 5 : Simulation benchmark protocols and zero-overlap seed isolation. All online teacher exploration and Stage 3 recursive-improvement rollouts strictly avoid held-out evaluation layouts and out-of-distribution perturbation assets.",
+      "rows": [
+        "\\ruath Benchmark | \\ruath Sim. / Robot | \\ruath Task Scope | \\ruath Official Evaluation Protocol | \\ruath Disjoint Train & RL Pool",
+        "RoboDojo [ 13 ] 5-dim. bimanual | Isaac Sim Dual ARX X5 | 42 tasks (30 std., 12 std./rand. pairs) | 6,300 eps: held-out seeds 0–2, layouts 0–49 (25 std. + 25 rand. on Gen.) | Dedicated train layouts; dynamic PRNG \\text{seed}\\in[50{,}000,\\,90{,}000]",
+        "RoboDojo [ 13 ]",
+        "5-dim. bimanual",
+        "Isaac Sim",
+        "Dual ARX X5",
+        "RoboTwin 2.0 [ 14 ] Clean \\to Rand. | SAPIEN Dual Aloha | 50 tasks (clean & domain-randomized) | 10,000 eps: held-out 5,000 clean + 5,000 rand. (100 seeds/task, \\text{seed}\\geq 10^{5} ) | Clean demos (seen instructions); clean PRNG \\text{seed}\\in[7{,}300,\\,90{,}000]",
+        "RoboTwin 2.0 [ 14 ]",
+        "Clean \\to Rand.",
+        "SAPIEN",
+        "Dual Aloha",
+        "LIBERO Series [ 61 , 122 , 21 ] | MuJoCo 3.5 Franka Panda | 40 base tasks + 4-axis PRO + 7-axis Plus | 19,930 eps: LIBERO (2,000 official; 400 held-out inits 0–9), PRO (7,900), Plus (10,030) | Std. inits 10–45 (val. 46–49); continuous PRNG \\text{seed}\\in[10{,}000,\\,90{,}000]",
+        "LIBERO Series",
+        "[ 61 , 122 , 21 ]",
+        "MuJoCo 3.5",
+        "Franka Panda"
+      ]
+    },
+    {
+      "id": "A1.T6",
+      "caption": "Table 6 : Four-tier automated trajectory quality grading applied to curated and self-generated rollouts. Only Tier-S and Tier-A episodes enter Stage 2 SFT and Stage 3 consolidation, with cross-task supervised token ratios bounded within \\leq 2.5\\times .",
+      "rows": [
+        "\\ruath Quality Tier | \\ruath SFT Share | \\ruath Automated Admission Criteria | \\ruath Supervision Rule",
+        "Tier-S Golden clean | \\geq 85\\% | Native success; 2\\leq K\\leq 16 turns ( \\leq 6 – 8 on std. tasks); \\geq 75\\% motion turns; \\leq 3.5\\,\\text{KB} /turn; zero scene-wide color thresholds on appearance-shift benchmarks (LIBERO, RoboTwin 2.0), 3D magic literals, or runtime errors; 100\\% CoT pixel match | Supervise all turns ( m_{k}=1 )",
+        "Tier-S",
+        "Golden clean",
+        "Tier-A Golden recovery | 5\\% – 15\\% | Meets all Tier-S grounding and conciseness gates, with one contact, slip, or reachability anomaly followed by visual re-alignment and completion ( K\\leq 22 ) | Mask anomaly ( m_{k}=0 ); supervise recovery ( m_{k+1}=1 )",
+        "Tier-A",
+        "Golden recovery",
+        "Tier-C Verbose valid | 0\\% | Valid pure-RGB completion with 17 – 85 fragmented turns, >25\\% zero-step observation loops, or post-hoc third-person captions | Stage 1 CPT only (excluded from SFT)",
+        "Tier-C",
+        "Verbose valid",
+        "Tier-D Rejected | Excluded | Scene-wide hardcoded color mask on appearance-shift benchmarks, unmeasured 3D literal, privileged key, Python syntax/name traceback, >4.5\\,\\text{KB} single-turn cell, or >32\\text{k} tokens | Discarded before indexing",
+        "Tier-D",
+        "Rejected"
+      ]
+    },
+    {
+      "id": "A1.T7",
+      "caption": "Table 7 : Architectural, training, and inference details across simulation benchmarks. All models initialize from the same Stage 1 continual pre-training checkpoint with the ViT vision encoder frozen throughout.\nArrows ( \\to ) denote initial followed by continual fine-tuning schedules.\nPrompt cap bounds post-projected multi-turn input context ( \\leq 20.0\\text{k} observed on LIBERO, averaging \\sim 380 output tokens/turn within the 32,768-token max_model_len ceiling, where 9,216 is the per-call sampler cap).\nVisual tokens per view follow the measured tokenization in Table 8 (Appendix A.4 ).",
+      "rows": [
+        " | RoboDojo | RoboTwin 2.0 | LIBERO",
+        "Vision Encoder (Frozen ViT) |  |  |",
+        "Input resolution | 640\\times 480\\times 3 | 320\\times 240\\times 3 | 256\\times 256\\times 3",
+        "Camera views | 3 | 3 | 2",
+        "Patch size & spatial merger | 16\\times 16 patch, 2\\times 2 spatial merger",
+        "Dynamic pixel budget | [65{,}536,\\,327{,}680] | [65{,}536,\\,262{,}144] | [65{,}536,\\,262{,}144]",
+        "Num. layers / hidden dim. | 27 / 1152 | 27 / 1152 | 27 / 1152",
+        "Parameters | 415.9M (frozen) | 415.9M (frozen) | 415.9M (frozen)",
+        "Language Backbone |  |  |",
+        "Base checkpoint | Qwen3.5-9B | Qwen3.5-9B | Qwen3.5-9B",
+        "Num. layers (linear + GQA) | 32 (24+8) | 32 (24+8) | 32 (24+8)",
+        "Hidden dim. | 4096 | 4096 | 4096",
+        "MLP intermediate dim. | 12,288 | 12,288 | 12,288",
+        "Attention heads (Q / KV) | 16 / 4 | 16 / 4 | 16 / 4",
+        "Trainable parameters | 9.0B | 9.0B | 9.0B",
+        "Stage 2: Supervised Fine-Tuning |  |  |",
+        "Stage 1 initialization | 1-epoch cross-benchmark robot code + 127k CoT VQA",
+        "Optimizer & precision | AdamW ( bfloat16 compute, FP32 master weights)",
+        "Learning rate schedule | Cosine decay with 5% linear warmup",
+        "Curated episodes | 1,620 | 10,203 | 6,410",
+        "Supervised turns | 7,156 | 38,458 | 29,189",
+        "Learning rate | 1.0\\times 10^{-5} | 1.0\\times 10^{-5}\\to 7.0\\times 10^{-6} | 1.5\\times 10^{-5}\\to 8.0\\times 10^{-6}",
+        "Global batch size | 64 | 64 | 48",
+        "Training epochs | 5 | 3\\to 2 | 3\\to 2",
+        "Loss weights (code / \\gamma_{\\mathrm{r}} / \\lambda_{\\mathrm{num}} ) | 1.0 / 0.60 / 0.25 | 1.0 / 0.45 / 0.30 | 1.0 / 0.60 / 0.25",
+        "Stage 3: Online RL and Consolidation |  |  |",
+        "Iterative rounds ( R ) | 2 | 4 | 14",
+        "Rollout group size ( G ) | 8 | 6 | 8",
+        "Global batch size | 128 | 64 | 48",
+        "Steps per round (1 epoch) | 10–16 | 48–62 | \\sim 90",
+        "Learning rate | 1.0\\times 10^{-6} | 1.2\\times 10^{-6} | 1.2\\times 10^{-6}",
+        "Asymmetric clip bounds ( \\varepsilon_{\\mathrm{low}},\\varepsilon_{\\mathrm{high}} ) | (0.20,\\,0.28)",
+        "Rollout IS cap ( c_{\\mathrm{max}} ) | 2.0 | – ( w=1 ) | – ( w=1 )",
+        "Dual-clip ceiling ( c_{\\mathrm{dual}} ) | 3.0 | – | –",
+        "KL / anchor weights ( \\beta / \\lambda_{\\mathrm{anc}} ) | 0.0 / 0.30 | 0.055 / 0.22 | 0.06{\\to}0.055 / 0.20{\\to}0.22",
+        "Reasoning loss weight | 1.00 | 0.60 | 0.60",
+        "Early-turn exemption ( k_{\\mathrm{exempt}} ) | 1 | 1 (+ verified pre-grasp) | 1 (+ verified pre-grasp)",
+        "Negative-advantage guardrail | \\alpha=0.18 ( |\\tilde{A}|\\leq 0.25 ) | \\alpha=0.45 ( |\\tilde{A}|\\leq 0.60 ) | Clean-only negatives",
+        "Inference and Serving ( vLLM ) |  |  |",
+        "Prompt cap / max_model_len | 32,768 / 65,536 | 32,768 / 49,152 | 32,768 / 32,768",
+        "Max output tokens per turn | 24,576 | 9,216 | 9,216",
+        "Visual tokens / view (max images) | 300, crop \\leq 320 (16) | 80 (16) | 64 (12)",
+        "Max closed-loop turns | 80 | 40 | 40",
+        "Decoding temperature ( T ) | 0.0 | 0.0 | 1.0"
+      ]
+    },
+    {
+      "id": "A1.T8",
+      "caption": "Table 8 : Measured visual tokenization per camera view. Token counts are obtained with the Qwen3.5-9B image processor ( 16\\times 16 patches, 2\\times 2 merger, 32-px alignment) under the pixel budgets in Table 7 . \\ruath Projector budget is the conservative per-image cost assumed by the client-side context projector when deciding sliding-window eviction (capped at 16, 16, and 12 live images per prompt at evaluation on RoboDojo, RoboTwin 2.0, and LIBERO, respectively).",
+      "rows": [
+        "Benchmark | Native \\to resized frame | image_grid_thw | ViT patches | Tokens / view | Projector budget",
+        "RoboDojo | 640\\times 480\\to 640\\times 480 | [1,30,40] | 1,200 | 300 (crop \\leq 320) | 384 (default 1,536)",
+        "RoboTwin 2.0 | 320\\times 240\\to 320\\times 256 | [1,16,20] | 320 | 80 | 160",
+        "LIBERO | 256\\times 256\\to 256\\times 256 | [1,16,16] | 256 | 64 | 128"
+      ]
+    },
+    {
+      "id": "A2.T9",
+      "caption": "Table 9 : Complete three-seed RoboDojo evaluation of Native-RUA-9B across all 42 bimanual manipulation tasks (6,300 episodes). Each seed evaluates 50 held-out layouts per task (2,100 episodes/seed) under the official RoboDojo-Sim protocol [ 13 ] , reporting unrounded macro-averaged success rate (SR, %) and partial-progress Score (0–100) with sample standard deviation across the three seeds.",
+      "rows": [
+        "\\ruath Dimension | \\ruath Seed 0 \\ruath (SR / Score) | \\ruath Seed 1 \\ruath (SR / Score) | \\ruath Seed 2 \\ruath (SR / Score) | \\ruath 3-Seed Mean \\ruath \\pm Std (SR %) | \\ruath 3-Seed Mean \\ruath \\pm Std (Score)",
+        "\\ruath Seed 0",
+        "\\ruath (SR / Score)",
+        "\\ruath Seed 1",
+        "\\ruath (SR / Score)",
+        "\\ruath Seed 2",
+        "\\ruath (SR / Score)",
+        "\\ruath 3-Seed Mean",
+        "\\ruath \\pm Std (SR %)",
+        "\\ruath 3-Seed Mean",
+        "\\ruath \\pm Std (Score)",
+        "Generalization | 41.67 / 48.91 | 41.83 / 48.50 | 41.33 / 47.99 | 41.61 \\pm 0.25 | 48.47 \\pm 0.46",
+        "Precision | 65.50 / 72.15 | 66.50 / 73.25 | 67.50 / 73.71 | 66.50 \\pm 1.00 | 73.04 \\pm 0.80",
+        "Long-Horizon | 47.25 / 67.21 | 46.00 / 66.38 | 47.00 / 66.75 | 46.75 \\pm 0.66 | 66.78 \\pm 0.42",
+        "Memory | 55.00 / 56.93 | 55.67 / 57.63 | 59.00 / 60.72 | 56.56 \\pm 2.14 | 58.43 \\pm 2.01",
+        "Open | 45.25 / 53.26 | 46.25 / 53.66 | 43.00 / 50.41 | 44.83 \\pm 1.66 | 52.45 \\pm 1.77",
+        "\\ruahighlight Overall (4-Dim w/o Open) | 52.35 / 61.30 | 52.50 / 61.44 | 53.71 / 62.29 | 52.85 \\pm 0.74 | 61.68 \\pm 0.54",
+        "\\ruahighlight Overall (5-Dim Macro Avg) | 50.93 / 59.69 | 51.25 / 59.88 | 51.57 / 59.92 | 51.25 \\pm 0.32 | 59.83 \\pm 0.12"
+      ]
+    },
+    {
+      "id": "A2.T10",
+      "caption": "Table 10 : Per-dimension out-of-distribution generalization across LIBERO-PRO (7,900 episodes over 40/40/39/39 task variants) and LIBERO-Plus (10,030 episodes; success rate, %). Per-dimension LIBERO-Plus breakdowns for \\pi_{0.5} (85.7% overall) and SANA-Robot (94.0% overall) are not itemized in [ 93 , 121 ] .",
+      "rows": [
+        "\\ruath Method | \\ruath LIBERO-PRO (4 Axes) | \\ruath LIBERO-Plus (7 Axes)",
+        "\\ruath Task | \\ruath Swap | \\ruath Lang. | \\ruath Obj. | \\ruath BG | \\ruath Light | \\ruath Lang. | \\ruath Cam. | \\ruath Layout | \\ruath Noise | \\ruath Robot",
+        "OpenVLA [ 47 ] | 0.0 | 0.0 | 97.3 | 93.0 | 25.3 | 4.4 | 26.8 | 1.1 | 31.6 | 19.3 | 4.1",
+        "OpenVLA-OFT [ 45 ] | 0.6 | 5.8 | 59.0 | 27.6 | 92.4 | 85.8 | 81.5 | 59.7 | 77.1 | 76.7 | 37.2",
+        "\\pi_{0} [ 6 ] | 0.0 | 0.0 | 90.5 | 90.5 | 78.5 | 79.6 | 61.0 | 15.8 | 70.4 | 79.4 | 6.6",
+        "\\pi_{0.5} [ 75 ] | 0.8 | 20.8 | 95.8 | 96.0 | – | – | – | – | – | – | –",
+        "SANA-Robot (4.5B) [ 121 ] | 37.7 | 47.7 | 98.1 | 89.0 | – | – | – | – | – | – | –",
+        "MolmoAct [ 49 , 121 ] | 1.5 | 1.5 | 85.8 | 76.0 | – | – | – | – | – | – | –",
+        "PEAR (27B) [ 93 ] | 57.4 | 57.5 | 73.3 | 60.2 | 70.8 | 69.8 | 68.4 | 67.5 | 65.4 | 60.0 | 37.9",
+        "\\ruahighlight \\star Native-RUA-9B (Ours) | 65.7 | 65.4 | 92.3 | 73.4 | 87.6 | 91.6 | 82.2 | 73.2 | 83.1 | 77.7 | 91.7"
+      ]
+    },
+    {
+      "id": "A2.T11",
+      "caption": "Table 11 : Complete per-axis out-of-distribution generalization (success rate, %) and runtime telemetry across all 14 LIBERO ablation variants ( T=1.0 ). Success rates span 80 Task , 80 Swap , 78 Language , and 78 Object episodes on four-axis LIBERO-PRO (316 scored episodes out of 386 raw runner trials) and 40 episodes per axis on seven-axis LIBERO-Plus (280 episodes); \\ruath Turns and \\ruath Max (peak post-truncation input prompt tokens) are logged across all 1,066 runner trials under a 32,768-token max_model_len window (0.0% overflow on all variants except w/o Context Projection at 1.1% and Naive GRPO at 3.0%, counting turns where input prompt plus generated output reaches 32,768 tokens).",
+      "rows": [
+        "\\ruath Ablation Variant | \\ruath LIBERO-PRO (4 Axes) | \\ruath LIBERO-Plus (7 Axes) | \\ruath Runtime",
+        " | \\ruath Task | \\ruath Swap | \\ruath Lang. | \\ruath Obj. | \\ruath BG | \\ruath Light | \\ruath Lang. | \\ruath Cam. | \\ruath Lay. | \\ruath Noise | \\ruath Rob. | \\ruath Turns | \\ruath Max",
+        "Inference & Runtime Ablations on Full Native-RUA-9B (§ 3.2 )",
+        "Full Native-RUA-9B (Ours) | 61.3 | 57.5 | 93.6 | 76.9 | 92.5 | 92.5 | 90.0 | 77.5 | 82.5 | 72.5 | 87.5 | 4.6 | 20.0k",
+        "w/o 2D Coordinate Grid | 58.8 | 46.3 | 87.2 | 66.7 | 90.0 | 82.5 | 77.5 | 65.0 | 82.5 | 57.5 | 85.0 | 4.7 | 20.0k",
+        "1-View Planar (w/o Eq. 1 ) | 32.5 | 35.0 | 51.3 | 35.9 | 32.5 | 52.5 | 30.0 | 42.5 | 40.0 | 30.0 | 47.5 | 5.9 | 20.6k",
+        "Open-Loop (w/o Re-Plan) | 60.0 | 53.8 | 84.6 | 70.5 | 92.5 | 85.0 | 80.0 | 67.5 | 75.0 | 62.5 | 87.5 | 5.0 | 19.8k",
+        "w/o Sandbox Persistence | 37.5 | 40.0 | 64.1 | 61.5 | 55.0 | 65.0 | 60.0 | 45.0 | 62.5 | 45.0 | 55.0 | 6.1 | 20.1k",
+        "w/o Context Projection | 62.5 | 53.8 | 87.2 | 64.1 | 90.0 | 80.0 | 85.0 | 70.0 | 77.5 | 67.5 | 82.5 | 5.9 | 32.8k",
+        "Trajectory Curation, Representation & Stage 1–2 Objectives under 6.4k SFT (§ 3.2 – 3.4 )",
+        "Full Stage 2 SFT | 57.5 | 53.8 | 80.8 | 67.9 | 67.5 | 75.0 | 85.0 | 75.0 | 77.5 | 75.0 | 67.5 | 5.3 | 19.9k",
+        "Absolute Pose (w/o Eq. 2 ) | 46.3 | 28.8 | 79.5 | 51.3 | 72.5 | 52.5 | 65.0 | 50.0 | 45.0 | 57.5 | 67.5 | 6.2 | 19.8k",
+        "w/o Domain Rand. | 42.5 | 43.8 | 93.6 | 66.7 | 87.5 | 72.5 | 90.0 | 35.0 | 77.5 | 62.5 | 77.5 | 5.4 | 19.9k",
+        "Unmasked Recovery ( m_{k}{=}1 ) | 55.0 | 55.0 | 79.5 | 61.5 | 67.5 | 65.0 | 70.0 | 80.0 | 72.5 | 65.0 | 75.0 | 5.2 | 19.8k",
+        "Masked Recovery ( m_{k}{=}0 ) | 53.8 | 55.0 | 83.3 | 60.3 | 72.5 | 60.0 | 72.5 | 75.0 | 72.5 | 80.0 | 72.5 | 5.1 | 19.7k",
+        "w/o Stage 1 CPT | 56.3 | 52.5 | 85.9 | 65.4 | 77.5 | 70.0 | 72.5 | 75.0 | 75.0 | 75.0 | 70.0 | 5.1 | 19.8k",
+        "w/o Wasserstein Loss | 57.5 | 58.8 | 82.1 | 60.3 | 77.5 | 60.0 | 70.0 | 75.0 | 67.5 | 67.5 | 65.0 | 5.3 | 19.9k",
+        "Stage 3 RL Guardrails Ablation (§ 3.4 , Eq. 4 )",
+        "Naive GRPO (w/o Guardrails) | 38.8 | 45.0 | 62.8 | 52.6 | 62.5 | 50.0 | 60.0 | 40.0 | 55.0 | 45.0 | 52.5 | 10.5 | 24.8k"
+      ]
+    },
+    {
+      "id": "A2.T12",
+      "caption": "Table 12 : Ablation of spatial grounding, multi-round recursive improvement, and support-plane calibration on RoboTwin 2.0 (success rate, %). All variants train exclusively on clean tabletop scenes and are evaluated at T=0.0 on a fixed 10-seed held-out subset (10 seeds \\times 50 tasks per condition, 1,000 nominal episodes at \\text{seed}\\geq 100000 ), reporting pooled micro success rates across all valid evaluated episodes for \\ruath Clean, \\ruath Rand., and \\ruath Avg. (all model code errors, empty grasps, and step-budget timeouts count strictly as failed episodes, while only SAPIEN simulator scene-initialization failures are excluded from valid episode denominators; full 100-seed 10,000-episode evaluation of the final model is reported in Table 3 ).",
+      "rows": [
+        "\\ruath Variant (Qwen3.5-9B, Clean-Only Training, Pure RGB) | \\ruath Success Rate (%)",
+        "\\ruath Clean | \\ruath Rand. | \\ruath Avg.",
+        "2D/3D Spatial Grounding (§ 3.2 )",
+        "Ungridded Free-Form Code SFT (2.2k clean eps) | 21.8 | 13.2 | 17.5",
+        "Coordinate-Grid + 3D Triangulation SFT (Round 1, 2.3k clean eps) | 66.8 | 38.8 | 52.6",
+        "Recursive Improvement & Support-Plane Calibration (§ 3.2 – 3.4 )",
+        "Round 1: + Guarded Turn-Level Online GRPO | 68.3 | 37.9 | 53.0",
+        "Round 2: SFT Consolidation (4.6k eps) + Online GRPO | 72.2 | 44.3 | 58.1",
+        "Round 3: SFT Consolidation (7.0k eps) + Online GRPO | 74.3 | 44.4 | 59.2",
+        "Round 4: SFT Consolidation | 73.2 | 48.0 | 60.5",
+        "+ Guarded Turn-Level Online GRPO (Fixed Table Height) | 75.8 | 48.3 | 61.9",
+        "\\ruahighlight \\star + Online Support-Plane 3D Calibration (Round 4, Ours) | 75.0 | 60.3 | 67.6"
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "id": "bib.bib95",
+      "text": "[1] M. Acharya, K. Kafle, and C. Kanan (2019) TallyQA: answering complex counting questions . In AAAI Conference on Artificial Intelligence , pp. 8076–8084 . Cited by: §A.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib12",
+      "text": "[2] M. Ahn, A. Brohan, N. Brown, Y. Chebotar, O. Cortes, B. David, C. Finn, C. Fu, et al. (2022) Do as i can, not as i say: grounding language in robotic affordances . arXiv preprint arXiv:2204.01691 . Cited by: Table 1 , §1 , §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib55",
+      "text": "[3] Anthropic (2026) Introducing Claude Fable 5.2 and Claude Mythos 5.2 . Note: https://www.anthropic.com/claude-fable-and-mythos-5-2 Cited by: §2.2 , §6 , footnote 9 .",
+      "links": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ]
+    },
+    {
+      "id": "bib.bib101",
+      "text": "[4] D. Azuma, T. Miyanishi, S. Kurita, and M. Kawanabe (2022) ScanQA: 3D question answering for spatial scene understanding . In IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) , pp. 19129–19139 . Cited by: §A.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib60",
+      "text": "[5] J. Bjorck, F. Castañeda, N. Cherniadev, X. Da, R. Ding, L. Fan, et al. (2025) GR00T N1: an open foundation model for generalist humanoid robots . arXiv preprint arXiv:2503.14734 . Cited by: Figure 1 , Figure 1 , Table 1 , §1 , §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib9",
+      "text": "[6] K. Black, N. Brown, D. Driess, A. Esmail, M. Equi, C. Finn, N. Fusai, L. Groom, K. Hausman, B. Ichter, et al. (2025) \\pi_{0} : A vision-language-action flow model for general robot control . In Proceedings of Robotics: Science and Systems (RSS) , Cited by: §A.2 , Table 10 , §2.1 , §3.2 , §4.2.3 , Table 4 , footnote 6 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib6",
+      "text": "[7] A. Brohan, N. Brown, J. Carbajal, Y. Chebotar, X. Chen, K. Choromanski, T. Ding, D. Driess, et al. (2023) RT-2: vision-language-action models transfer web knowledge to robotic control . arXiv preprint arXiv:2307.15818 . Cited by: Figure 1 , Figure 1 , §1 , §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib113",
+      "text": "[8] J. Cai, L. Ling, S. Chu, Z. Liu, J. Kang, Z. Liang, W. Xu, Y. Mao, W. Zhang, X. Yang, R. Ying, R. Zheng, and Y. Mu (2026) AHA-WAM: asynchronous horizon-adaptive world-action modeling with observation-guided context routing . arXiv preprint arXiv:2606.09811 . Cited by: §4.2.2 , Table 3 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib110",
+      "text": "[9] R. Cai, J. Guo, X. He, P. Jin, J. Li, B. Lin, F. Liu, W. Liu, F. Ma, K. Ma, et al. (2026) Xiaomi-Robotics-0: an open-sourced vision-language-action model with real-time execution . arXiv preprint arXiv:2602.12684 . Cited by: §4.2.2 , Table 3 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib45",
+      "text": "[10] N. Carion, L. Gustafson, Y. Hu, S. Debnath, R. Hu, D. Suris, C. Ryali, K. V. Alwala, H. Khedr, A. Huang, et al. (2026) SAM 3: segment anything with concepts . In International Conference on Learning Representations (ICLR) , Cited by: §1 , §2.2 , §3.1 , §4.1 , Table 3 , Table 3 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib62",
+      "text": "[11] C. Cheang, G. Chen, Y. Jing, T. Kong, H. Li, Y. Li, Y. Liu, H. Wu, J. Xu, Y. Yang, H. Zhang, and M. Zhu (2024) GR-2: a generative video-language-action model with web-scale knowledge for robot manipulation . arXiv preprint arXiv:2410.06158 . Cited by: §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib26",
+      "text": "[12] K. Chen, S. Xie, L. Fu, J. Yu, W. Pacini, S. Bajamahal, H. Kim, J. Drake, et al. (2026) GaP: a graph-as-policy multi-agent self-learning harness for variational automation tasks . arXiv preprint arXiv:2607.05369 . Cited by: Table 1 , §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib53",
+      "text": "[13] T. Chen, Y. Chen, Z. Li, J. Tang, K. Su, H. Lu, W. Wan, B. Chen, S. Liu, H. Yan, et al. (2026) RoboDojo: a unified sim-and-real benchmark for comprehensive evaluation of generalist robot manipulation policies . arXiv preprint arXiv:2607.04434 . Cited by: §A.2 , Table 5 , Table 9 , Table 9 , §1 , §3.1 , §3.3 , §4.1 , §4.2.1 , Table 2 , Table 2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib57",
+      "text": "[14] T. Chen, Z. Chen, B. Chen, Z. Cai, Y. Liu, Z. Li, Q. Liang, X. Lin, Y. Ge, Z. Gu, et al. (2025) RoboTwin 2.0: a scalable data generator and benchmark with strong domain randomization for robust bimanual robotic manipulation . arXiv preprint arXiv:2506.18088 . External Links: Link Cited by: §A.2 , Table 5 , §1 , §3.1 , §3.3 , §4.1 , §4.2.2 , Table 3 , Table 3 .",
+      "links": [
+        "https://arxiv.org/abs/2506.18088"
+      ]
+    },
+    {
+      "id": "bib.bib36",
+      "text": "[15] Z. Chu, E. T. Barr, C. Le Goues, P. O’Hearn, M. Harman, F. Sarro, and H. Ye (2026) OpenRUA: robot-use agents are zero-shot visuomotor policies . arXiv preprint arXiv:2610.02459 . Cited by: §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib46",
+      "text": "[16] C. Clark J. Zhang et al. (2026) Molmo2: open weights and data for vision-language models with video understanding and grounding . In IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) , Cited by: §1 , §2.2 , Table 3 , Table 3 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib103",
+      "text": "[17] E. Cui, Y. He, Z. Ma, Z. Chen, H. Tian, W. Wang, K. Li, Y. Wang, W. Wang, X. Zhu, L. Lu, T. Lu, Y. Wang, L. Wang, Y. Qiao, and J. Dai (2024) ShareGPT-4o: comprehensive multimodal annotations with GPT-4o . Note: https://github.com/OpenGVLab/ShareGPT-4o External Links: Link Cited by: §A.1 .",
+      "links": [
+        "https://github.com/OpenGVLab/ShareGPT-4o",
+        "https://github.com/OpenGVLab/ShareGPT-4o"
+      ]
+    },
+    {
+      "id": "bib.bib104",
+      "text": "[18] DeepSeek-AI, A. Xu, B. Li, B. Lin, B. Xue, B. Xian, B. Xu, B. Wu, B. Zhang, et al. (2026) DeepSeek-V4.1-Flash: pushing the limits of KV cache compression . arXiv preprint arXiv:2609.19969 . Cited by: §3.3 , §4.2.1 , Table 2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib118",
+      "text": "[19] P. Dong, K. Hung, D. Sadigh, and C. Finn (2026) Reinforcement learning for real-time vision-language-action policies . arXiv preprint arXiv:2609.18207 . Cited by: §6 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib33",
+      "text": "[20] Y. Fan, X. He, Y. Jiang, D. Wu, J. Wang, and X. Yue (2026) CaPtain: a pipeline for post-training code-as-policy robot agents . arXiv preprint arXiv:2610.40799 . Cited by: §1 , §2.2 , §2.2 , §3.1 , §4.2.2 , Table 3 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib52",
+      "text": "[21] S. Fei, S. Wang, J. Shi, Z. Dai, J. Cai, P. Qian, L. Ji, X. He, S. Zhang, Z. Fei, J. Fu, J. Gong, and X. Qiu (2025) LIBERO-Plus: in-depth robustness analysis of vision-language-action models . arXiv preprint arXiv:2510.13626 . Cited by: §A.2 , Table 5 , §B.2 , §1 , §1 , §3.1 , §3.2 , §4.1 , §4.2.3 , Table 4 , Table 4 , footnote 5 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib34",
+      "text": "[22] L. Fu, J. Yu, K. El-Refai, E. Kou, H. Xue, H. Huang, W. Xiao, G. Wang, D. Niu, L. Fei-Fei, G. Shi, J. Wu, S. Sastry, Y. Zhu, K. Goldberg, and L. Fan (2026) CaP-X: a framework for benchmarking and improving coding agents for robot manipulation . In International Conference on Machine Learning (ICML) , Cited by: §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib31",
+      "text": "[23] H. Gao, J. Zeng, A. Zhou, S. Ge, X. Shangguan, Y. Wang, Y. Wan, Z. Zheng, J. Zhu, X. Li, D. Wu, Y. Wang, L. He, Z. Jia, S. Wu, and X. He (2026) HexaShell: a universal harness for robot coding agents in simulation and the real world . arXiv preprint arXiv:2610.23479 . Cited by: Figure 1 , Figure 1 , Table 1 , §1 , §1 , §2.2 , §2.2 , §3.1 , footnote 9 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib77",
+      "text": "[24] Gemini Robotics Team, A. Abdolmaleki, S. Abeyruwan, J. Ainslie, J. Alayrac, et al. (2025) Gemini robotics 1.5: pushing the frontier of generalist robots with advanced embodied reasoning, thinking, and motion transfer . arXiv preprint arXiv:2510.03342 . Cited by: §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib61",
+      "text": "[25] Gemini Robotics Team, S. Abeyruwan, J. Ainslie, J. Alayrac, et al. (2025) Gemini robotics: bringing AI into the physical world . arXiv preprint arXiv:2503.20020 . Cited by: §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib67",
+      "text": "[26] GigaBrain Team et al. (2026) GigaBrain-0.7: scaling embodied foundation models to emergent capabilities with a three-system architecture . arXiv preprint arXiv:2608.15875 . Cited by: §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib83",
+      "text": "[27] Google DeepMind (2026) Gemini 4 Carbon: our next frontier model . Note: https://deepmind.google/models/model-cards/gemini-4-carbon/ Cited by: §2.2 , §3.3 , §6 .",
+      "links": [
+        "https://deepmind.google/models/model-cards/gemini-4-carbon/"
+      ]
+    },
+    {
+      "id": "bib.bib48",
+      "text": "[28] D. Guo, D. Yang, H. Zhang, J. Song, P. Wang, Q. Zhu, R. Xu, R. Zhang, S. Ma, X. Bi, et al. (2025) DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning . Nature 645 ( 8081 ), pp. 633–638 . Cited by: §3.4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib108",
+      "text": "[29] M. Guo, Z. Mo, J. Wang, Y. Zhang, K. Wang, Y. Deng, J. Zhang, Y. Rao, and S. Hu (2026) Transferring the intelligence of VLMs to robotic control . arXiv preprint arXiv:2609.22966 . Cited by: §4.2.2 , Table 3 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib30",
+      "text": "[30] M. Guo, Y. Zhang, Z. Mo, H. Wang, J. Wang, X. Chen, J. Song, Y. Deng, J. Li, X. Chu, H. Zhang, H. Gao, Y. Rao, and S. Hu (2026) A glimpse of training VLMs as foundation models for robotic manipulation . arXiv preprint arXiv:2611.29338 . External Links: Link Cited by: §A.1 , Table 1 , §1 , §1 , §2.3 , §3.2 , §4.2.2 , Table 3 , Table 3 , footnote 1 , footnote 5 .",
+      "links": [
+        "https://nanoastra.github.io/"
+      ]
+    },
+    {
+      "id": "bib.bib64",
+      "text": "[31] Y. Guo, H. Yan, Z. Zhong, Z. Zhang, Q. Yang, Q. Lu, et al. (2026) Video prediction policy 2: predict better, act better . arXiv preprint arXiv:2610.10270 . Cited by: §2.1 , §4.2.1 , Table 2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib44",
+      "text": "[32] Q. Han, K. Hu, L. Qiu, C. Wu, and K. He (2026) VISTA: a visual harness for reasoning in an interactive world . Note: https://vista-research.github.io/ Cited by: §6 .",
+      "links": [
+        "https://vista-research.github.io/"
+      ]
+    },
+    {
+      "id": "bib.bib43",
+      "text": "[33] Z. He, R. Li, Y. Lan, C. Jin, Z. Hou, and X. Pan (2026) ACAP: asynchronous coding agents for efficient robot control . arXiv preprint arXiv:2611.31205 . Cited by: §6 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib20",
+      "text": "[34] J. Hu, M. Shridhar, C. Lu, D. Shah, H. L. Chiang, J. Tan, and A. Xie (2026) What matters in orchestrating robot policies: a systematic study of hierarchical VLA agents . arXiv preprint arXiv:2606.10267 . Cited by: §2.2 , §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib63",
+      "text": "[35] Y. Hu, Y. Guo, P. Wang, X. Chen, Y. Wang, J. Zhang, K. Sreenath, C. Lu, and J. Chen (2024) Video prediction policy: a generalist robot policy with predictive visual representations . arXiv preprint arXiv:2412.14803 . Cited by: §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib119",
+      "text": "[36] L. Huang, Z. Wu, W. Wang, Y. Shi, M. Feng, J. He, C. Xie, Y. Liu, J. Zhou, A. Wang, et al. (2026) Wan-Streamer v0.1: end-to-end real-time interactive foundation models . arXiv preprint arXiv:2606.25041 . Cited by: §6 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib24",
+      "text": "[37] R. Huang, X. Zhang, H. Chen, Y. Li, Y. Wang, B. Lyu, H. Ye, C. Hong, Y. Wang, C. Su, et al. (2026) Scaling online exploration for robot agents . arXiv preprint arXiv:2610.22496 . Cited by: Table 1 , §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib16",
+      "text": "[38] W. Huang, C. Wang, Y. Li, R. Zhang, and L. Fei-Fei (2024) ReKep: spatio-temporal reasoning of relational keypoint constraints for robotic manipulation . arXiv preprint arXiv:2409.01652 . Cited by: §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib15",
+      "text": "[39] W. Huang, C. Wang, R. Zhang, Y. Li, J. Wu, and L. Fei-Fei (2023) VoxPoser: composable 3D value maps for robotic manipulation with language models . In Conference on Robot Learning (CoRL) , Cited by: §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib13",
+      "text": "[40] W. Huang, F. Xia, T. Xiao, H. Chan, J. Liang, P. Florence, A. Zeng, J. Tompson, et al. (2022) Inner Monologue: embodied reasoning through planning with language models . arXiv preprint arXiv:2207.05608 . Cited by: §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib94",
+      "text": "[41] D. A. Hudson and C. D. Manning (2019) GQA: a new dataset for real-world visual reasoning and compositional question answering . In IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) , pp. 6700–6709 . Cited by: §A.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib5",
+      "text": "[42] P. Isola (2026) Robot-use agents . Note: https://web.mit.edu/phillipi/www/writing/robot-use-agents.html Cited by: §1 , §1 , §2.1 , §2.2 , §2 , §6 .",
+      "links": [
+        "https://web.mit.edu/phillipi/www/writing/robot-use-agents.html"
+      ]
+    },
+    {
+      "id": "bib.bib100",
+      "text": "[43] H. Jhamtani and T. Berg-Kirkpatrick (2018) Learning to describe differences between pairs of similar images . In Conference on Empirical Methods in Natural Language Processing (EMNLP) , pp. 4024–4034 . Cited by: §A.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib93",
+      "text": "[44] J. Johnson, B. Hariharan, L. van der Maaten, L. Fei-Fei, C. L. Zitnick, and R. Girshick (2017) CLEVR: a diagnostic dataset for compositional language and elementary visual reasoning . In IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) , pp. 2901–2910 . Cited by: §A.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib76",
+      "text": "[45] M. J. Kim, C. Finn, and P. Liang (2025) Fine-tuning vision-language-action models: optimizing speed and success . In Proceedings of Robotics: Science and Systems (RSS) , Cited by: §A.2 , Table 10 , §2.1 , §4.2.3 , Table 4 , Table 4 , Table 4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib11",
+      "text": "[46] M. J. Kim, Y. Gao, T. Lin, Y. Lin, Y. Ge, G. Lam, P. Liang, S. Song, M. Liu, C. Finn, and J. Gu (2026) Cosmos Policy: fine-tuning video models for visuomotor control and planning . In International Conference on Learning Representations (ICLR) , Cited by: Figure 1 , Figure 1 , §1 , §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib7",
+      "text": "[47] M. J. Kim, K. Pertsch, S. Karamcheti, T. Xiao, A. Balakrishna, S. Nair, R. Rafailov, E. Foster, P. Sanketi, Q. Vuong, et al. (2025) OpenVLA: an open-source vision-language-action model . In Proceedings of the Conference on Robot Learning (CoRL) , Vol. 270 , pp. 2679–2713 . Cited by: §A.2 , Table 10 , Figure 1 , Figure 1 , Table 1 , §1 , §2.1 , §3.2 , §4.2.3 , Table 4 , footnote 5 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib91",
+      "text": "[48] R. Krishna, Y. Zhu, O. Groth, J. Johnson, K. Hata, J. Kravitz, S. Chen, Y. Kalantidis, L. Li, D. A. Shamma, M. S. Bernstein, and L. Fei-Fei (2017) Visual genome: connecting language and vision using crowdsourced dense image annotations . International Journal of Computer Vision (IJCV) 123 ( 1 ), pp. 32–73 . Cited by: §A.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib29",
+      "text": "[49] J. Lee, J. Duan, H. Fang, Y. Deng, S. Liu, B. Li, B. Fang, J. Zhang, Y. R. Wang, S. Lee, W. Han, W. Pumacay, A. Wu, R. Hendrix, K. Farley, E. VanderBilt, A. Farhadi, D. Fox, and R. Krishna (2025) MolmoAct: action reasoning models that can reason in space . arXiv preprint arXiv:2508.07917 . Cited by: Table 10 , Table 1 , §1 , §2.3 , §3.2 , §4.2.1 , §4.2.3 , Table 2 , Table 4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib19",
+      "text": "[50] Z. Lei, C. Liu, Y. Xiong, M. Xiong, Y. Ding, Z. Zhang, W. Li, and S. Chen (2026) Towards long-horizon embodied agents with tool-aligned vision-language-action models . arXiv preprint arXiv:2605.13119 . Cited by: §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib78",
+      "text": "[51] H. Li, Y. Zuo, J. Yu, Y. Zhang, Z. Yang, K. Zhang, X. Zhu, Y. Zhang, T. Chen, G. Cui, et al. (2026) SimpleVLA-RL: scaling VLA training via reinforcement learning . In International Conference on Learning Representations (ICLR) , Cited by: §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib73",
+      "text": "[52] L. Li, Q. Zhang, Y. Luo, S. Yang, R. Wang, F. Han, M. Yu, Z. Gao, N. Xue, X. Zhu, Y. Shen, and Y. Xu (2026) Causal world modeling for robot control . In Proceedings of Robotics: Science and Systems (RSS) , Cited by: §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib86",
+      "text": "[53] L. Li, M. Liu, X. Li, Z. Zhao, J. Shi, C. Zhao, H. Zhang, J. Tian, L. Zhong, H. Chen, and C. Shen (2026) RoboHarness-RL: agentic reinforcement learning for VLM-based robot manipulation . arXiv preprint arXiv:2611.32016 . Cited by: Figure 1 , Figure 1 , §1 , §1 , §2.2 , §2.2 , §3.2 , §3.4 , §4.2.2 , §4.2.3 , Table 3 , Table 3 , Table 3 , Table 3 , footnote 6 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib18",
+      "text": "[54] R. Li, Y. Zhou, Y. Zhu, K. Chen, J. Wang, S. Wang, K. Hu, M. Yu, B. Jiang, Z. Su, et al. (2026) RoboClaw: an agentic framework for scalable long-horizon robotic tasks . arXiv preprint arXiv:2603.11558 . Cited by: §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib65",
+      "text": "[55] S. Li, Y. Gao, D. Sadigh, and S. Song (2025) Unified video action model . In Proceedings of Robotics: Science and Systems (RSS) , Cited by: Figure 1 , Figure 1 , §1 , §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib37",
+      "text": "[56] W. Li, Y. Chi, Y. Zheng, C. Liu, X. Wang, M. Gao, Z. Jiang, D. Hong, C. Xiao, K. Yang, and Q. Na (2026) EmbodiedEvo: self-evolving coding agent for physical intelligence . arXiv preprint arXiv:2610.18867 . Cited by: §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib70",
+      "text": "[57] Y. Li, Y. Zeng, K. L. Cheng, J. Zhu, H. Wang, W. Wang, Y. Meng, H. Ouyang, Q. Wang, Y. Yu, Z. Wang, Y. Zhang, Y. Shen, and D. Lin (2026) CameraAnything: refilming videos with arbitrary camera control . arXiv preprint arXiv:2607.24591 . Cited by: §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib41",
+      "text": "[58] Z. Li, Y. Zhang, W. Li, H. Huang, C. Wang, S. Deng, Y. Wei, T. Zhang, B. Xie, B. Zhou, Y. Chang, K. Zhou, Y. Chen, J. Cheng, and Y. Li (2026) Robo-Harness K1: harnessing robot-use agents via perception augmentation . arXiv preprint arXiv:2609.29389 . Cited by: §2.2 , §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib14",
+      "text": "[59] J. Liang, W. Huang, F. Xia, P. Xu, K. Hausman, B. Ichter, P. Florence, and A. Zeng (2023) Code as policies: language model programs for embodied control . In IEEE International Conference on Robotics and Automation (ICRA) , Cited by: Table 1 , §1 , §2.2 , footnote 6 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib97",
+      "text": "[60] T. Lin, M. Maire, S. Belongie, J. Hays, P. Perona, D. Ramanan, P. Dollár, and C. L. Zitnick (2014) Microsoft COCO: common objects in context . In European Conference on Computer Vision (ECCV) , pp. 740–755 . Cited by: §A.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib50",
+      "text": "[61] B. Liu, Y. Zhu, C. Gao, Y. Feng, Q. Liu, Y. Zhu, and P. Stone (2023) LIBERO: benchmarking knowledge transfer for lifelong robot learning . In Advances in Neural Information Processing Systems (NeurIPS) Datasets and Benchmarks , Cited by: §A.2 , Table 5 , §1 , §3.1 , §3.3 , §4.1 , §4.2.3 , Table 4 , Table 4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib102",
+      "text": "[62] F. Liu, G. Emerson, and N. Collier (2023) Visual spatial reasoning . Transactions of the Association for Computational Linguistics (TACL) 11 , pp. 635–651 . Cited by: §A.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib35",
+      "text": "[63] H. Liu, X. Li, S. Yao, P. Shi, T. Zhou, J. Huang, F. Huang, and J. Mao (2026) Guava: distilling frontier VLMs into a compact agent through a robotic manipulation harness . arXiv preprint arXiv:2606.18363 . Cited by: §1 , §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib59",
+      "text": "[64] S. Liu, L. Wu, B. Li, H. Tan, H. Chen, Z. Wang, K. Xu, H. Su, and J. Zhu (2024) RDT-1B: a diffusion foundation model for bimanual manipulation . arXiv preprint arXiv:2410.07864 . Cited by: §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib23",
+      "text": "[65] X. Liu, B. Xu, W. Bao, M. Li, W. Bao, C. Chen, and Y. Shang (2026) AgenticRoboRL: bringing coding-agent post-training to agentic robotics . arXiv preprint arXiv:2610.28589 . Cited by: §F.2 , §3.4 , §4.2.3 , §4.2.3 , Table 4 , Table 4 , Table 4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib85",
+      "text": "[66] Z. Liu, C. Chen, W. Li, P. Qi, T. Pang, C. Du, W. S. Lee, and M. Lin (2025) Understanding R1-Zero-Like training: a critical perspective . arXiv preprint arXiv:2503.20783 . Cited by: §F.1 , §F.2 , §3.4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib25",
+      "text": "[67] R. Lu, Y. Wu, E. Kou, L. Fu, W. Xiao, A. Mandlekar, Y. Xu, G. Shi, K. Goldberg, A. Chen, et al. (2026) ASPIRE: agentic /Skills discovery for robotics . arXiv preprint arXiv:2607.00272 . Cited by: Table 1 , §1 , §2.2 , §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib38",
+      "text": "[68] Y. Lyu, X. Jiang, W. Li, S. Lu, and G. Zhang (2026) CodeActionBench: evaluating agentic code-as-policy for embodied manipulation . arXiv preprint arXiv:2609.33807 . Cited by: §1 , §2.2 , §3.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib1",
+      "text": "[69] H. Moravec (1988) Mind children: the future of robot and human intelligence . Harvard University Press , Cambridge, MA . Cited by: §1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib8",
+      "text": "[70] Octo Model Team, D. Ghosh, H. Walke, K. Pertsch, K. Black, O. Mees, S. Dasari, J. Hejna, et al. (2024) Octo: an open-source generalist robot policy . arXiv preprint arXiv:2405.12213 . Cited by: §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib54",
+      "text": "[71] OpenAI (2026) GPT-6 Astra: a new generation of intelligence . Note: https://openai.com/index/gpt-6-astra/ Cited by: §1 , §2.2 , §4.2.1 , §4.2.3 , Table 4 .",
+      "links": [
+        "https://openai.com/index/gpt-6-astra/"
+      ]
+    },
+    {
+      "id": "bib.bib82",
+      "text": "[72] OpenAI (2026) GPT-6.2 Astra and Sol system card . Note: https://deploymentsafety.openai.com/gpt-6-2-astra-sol Cited by: §3.3 , §6 .",
+      "links": [
+        "https://deploymentsafety.openai.com/gpt-6-2-astra-sol"
+      ]
+    },
+    {
+      "id": "bib.bib58",
+      "text": "[73] A. O’Neill, A. Rehman, A. Gupta, A. Maddukuri, A. Gupta, A. Padalkar, A. Lee, A. Pooley, A. Gupta, A. Mandlekar, et al. (2023) Open X-Embodiment: robotic learning datasets and RT-X models . arXiv preprint arXiv:2310.08864 . Cited by: §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib79",
+      "text": "[74] Physical Intelligence, A. Amin, R. Aniceto, A. Balakrishna, K. Black, K. Conley, G. Connors, J. Darpinian, K. Dhabalia, J. DiCarlo, et al. (2025) \\pi^{*}_{0.6} : A VLA that learns from experience . arXiv preprint arXiv:2511.14759 . Cited by: §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib10",
+      "text": "[75] Physical Intelligence, K. Black, N. Brown, J. Darpinian, K. Dhabalia, D. Driess, A. Esmail, M. Equi, C. Finn, et al. (2025) \\pi_{0.5} : A vision-language-action model with open-world generalization . In Proceedings of the 9th Conference on Robot Learning (CoRL) , Vol. 305 , pp. 17–40 . Cited by: §A.2 , Table 10 , Figure 1 , Figure 1 , Table 1 , §1 , §1 , §2.1 , §3.2 , §4.2.1 , §4.2.2 , §4.2.3 , Table 2 , Table 3 , Table 4 , footnote 5 , footnote 6 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib2",
+      "text": "[76] Physical Intelligence (2025) Moravec’s paradox and the robot olympics . Note: https://www.pi.website/blog/olympics Cited by: §1 , §2.1 .",
+      "links": [
+        "https://www.pi.website/blog/olympics"
+      ]
+    },
+    {
+      "id": "bib.bib3",
+      "text": "[77] P. Putta, E. Mills, N. Garg, S. Motwani, C. Finn, D. Garg, and R. Rafailov (2024) Agent Q: advanced reasoning and learning for autonomous AI agents . arXiv preprint arXiv:2408.07199 . External Links: Link Cited by: §2.2 , §2.3 .",
+      "links": [
+        "https://arxiv.org/abs/2408.07199"
+      ]
+    },
+    {
+      "id": "bib.bib4",
+      "text": "[78] Y. Qin, Y. Ye, J. Fang, H. Wang, S. Liang, S. Tian, J. Zhang, J. Li, Y. Li, et al. (2025) UI-TARS: pioneering automated GUI interaction with native agents . arXiv preprint arXiv:2501.12326 . Cited by: §2.2 , §2.3 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib47",
+      "text": "[79] Qwen Team (2026) Qwen3.5: towards native multimodal agents . Note: https://qwen.ai/blog?id=qwen3.5 Cited by: §4.1 , §6 .",
+      "links": [
+        "https://qwen.ai/blog?id=qwen3.5"
+      ]
+    },
+    {
+      "id": "bib.bib105",
+      "text": "[80] RoboDojo Team (2026) RoboDojo official leaderboard . Note: https://robodojo-benchmark.com/leaderboard External Links: Link Cited by: §4.2.1 , Table 2 , Table 2 , Table 2 , Table 2 , Table 2 , Table 2 , Table 2 , Table 2 , footnote 9 .",
+      "links": [
+        "https://robodojo-benchmark.com/leaderboard",
+        "https://robodojo-benchmark.com/leaderboard"
+      ]
+    },
+    {
+      "id": "bib.bib107",
+      "text": "[81] RoboTwin Team (2026) RoboTwin 2.0 official leaderboard . Note: https://robotwin-platform.github.io/leaderboard External Links: Link Cited by: §4.2.2 , Table 3 , Table 3 , Table 3 , Table 3 , Table 3 , Table 3 , Table 3 , Table 3 , Table 3 , Table 3 .",
+      "links": [
+        "https://robotwin-platform.github.io/leaderboard",
+        "https://robotwin-platform.github.io/leaderboard"
+      ]
+    },
+    {
+      "id": "bib.bib122",
+      "text": "[82] J. Schulman, F. Wolski, P. Dhariwal, A. Radford, and O. Klimov (2017) Proximal policy optimization algorithms . arXiv preprint arXiv:1707.06347 . Cited by: §F.2 , §3.4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib49",
+      "text": "[83] Z. Shao, P. Wang, Q. Zhu, R. Xu, J. Song, X. Bi, H. Zhang, M. Zhang, et al. (2024) DeepSeekMath: pushing the limits of mathematical reasoning in open language models . arXiv preprint arXiv:2402.03300 . Cited by: §3.4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib27",
+      "text": "[84] Z. Shen, H. You, Y. Liu, Z. Zheng, L. Zha, K. Yamazaki, M. Zhang, S. Huang, et al. (2026) EmbodiedSWE: coding agents for long horizon dexterous robotics . arXiv preprint arXiv:2609.27308 . Cited by: §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib22",
+      "text": "[85] L. X. Shi, B. Ichter, M. Equi, L. Ke, K. Pertsch, Q. Vuong, J. Tanner, A. Walling, et al. (2025) Hi Robot: open-ended instruction following with hierarchical vision-language-action models . arXiv preprint arXiv:2502.19417 . Cited by: Table 1 , §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib98",
+      "text": "[86] M. Shridhar, X. Yuan, M. Côté, Y. Bisk, A. Trischler, and M. Hausknecht (2021) ALFWorld: aligning text and embodied environments for interactive learning . In International Conference on Learning Representations (ICLR) , Cited by: §A.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib32",
+      "text": "[87] R. Si, J. Bi, S. Yang, R. Ni, W. Huang, Q. Wang, S. Jiang, Y. Zhang, F. Ruan, K. Zhang, D. Wang, X. Li, H. Feng, Z. Dong, and D. Zhou (2026) Fewer tokens, better action: GPT-6 Astra robot agents with 14% higher success rate but 65% fewer tokens . arXiv preprint arXiv:2610.01939 . Cited by: Figure 1 , Figure 1 , §1 , §2.2 , §4.2.2 , Table 3 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib96",
+      "text": "[88] A. Suhr, S. Zhou, A. Zhang, I. Zhang, H. Bai, and Y. Artzi (2019) A corpus for reasoning about natural language grounded in photographs . In Annual Meeting of the Association for Computational Linguistics (ACL) , pp. 6418–6428 . Cited by: §A.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib72",
+      "text": "[89] H. Sun, J. Pei, F. Kang, Z. Liu, Y. Li, B. Jiang, H. Xue, C. Zhou, et al. (2026) Riemann-1.0: an embodied world action model for physical AI . arXiv preprint arXiv:2608.27033 . Cited by: Table 1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib114",
+      "text": "[90] B. Sundaralingam, S. K. S. Hari, A. Fishman, C. Garrett, K. Van Wyk, V. Blukis, A. Millane, H. Oleynikova, A. Handa, F. Ramos, N. Ratliff, and D. Fox (2023) CuRobo: parallelized collision-free robot motion generation . In IEEE International Conference on Robotics and Automation (ICRA) , pp. 8112–8119 . Cited by: Table 3 , Table 3 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib115",
+      "text": "[91] M. Sundermeyer, A. Mousavian, R. Triebel, and D. Fox (2021) Contact-GraspNet: efficient 6-DoF grasp generation in cluttered scenes . In IEEE International Conference on Robotics and Automation (ICRA) , pp. 13438–13444 . Cited by: Table 3 , Table 3 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib42",
+      "text": "[92] X. Tan, Y. Wang, Z. Wang, and W. Yuan (2026) FORCA: a force-aware coding agent for contact-rich robot manipulation . arXiv preprint arXiv:2610.31841 . Cited by: §1 , §2.2 , §3.2 , §6 , footnote 6 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib28",
+      "text": "[93] J. Tang, Z. Zhang, J. Guo, F. Zhao, Y. Zhao, Z. Li, X. Li, Y. Zhao, S. Bian, Z. Liu, and S. Han (2026) Training reasoning models in simulation to natively use real robots . arXiv preprint arXiv:2611.18562 . Cited by: §A.2 , Table 10 , Table 10 , Table 10 , Table 1 , §1 , §1 , §2.3 , §3.2 , §3.2 , §4.2.1 , §4.2.1 , §4.2.3 , §4.2.3 , Table 2 , Table 2 , Table 2 , Table 4 , Table 4 , Table 4 , Table 4 , Table 4 , footnote 2 , footnote 5 , footnote 6 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib120",
+      "text": "[94] L. Tao, B. Peng, W. Yao, T. Ge, H. Cheng, M. H. Wang, J. Gao, and S. Li (2026) TRACE: turn-level reward assignment via credit estimation for long-horizon agents . arXiv preprint arXiv:2607.13988 . Cited by: §6 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib68",
+      "text": "[95] A. Wang, B. Ai, B. Wen, C. Mao, C. Xie, D. Chen, F. Yu, H. Zhao, J. Yang, J. Zeng, J. Wang, J. Zhang, J. Zhou, J. Wang, J. Chen, K. Zhu, K. Zhao, K. Yan, L. Huang, X. Meng, N. Zhang, P. Li, P. Wu, R. Chu, R. Feng, S. Zhang, S. Sun, T. Fang, T. Wang, T. Gui, T. Weng, T. Shen, W. Lin, W. Wang, W. Wang, W. Zhou, W. Wang, W. Shen, W. Yu, X. Shi, X. Huang, X. Xu, Y. Kou, Y. Lv, Y. Li, Y. Liu, Y. Wang, Y. Zhang, Y. Huang, Y. Li, Y. Wu, Y. Liu, Y. Pan, Y. Zheng, Y. Hong, Y. Shi, Y. Feng, Z. Jiang, Z. Han, Z. Wu, and Z. Liu (2025) Wan: open and advanced large-scale video generative models . ArXiv abs/2503.20314 . External Links: Link Cited by: §2.1 .",
+      "links": [
+        "https://api.semanticscholar.org/CorpusID:277321639"
+      ]
+    },
+    {
+      "id": "bib.bib89",
+      "text": "[96] J. Wang, L. Meng, Z. Weng, B. He, Z. Wu, and Y. Jiang (2023) To see is to believe: prompting GPT-4V for better visual instruction tuning . arXiv preprint arXiv:2311.07574 . Cited by: §A.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib21",
+      "text": "[97] W. Wang, W. Zhang, Y. Lin, Y. Yuan, T. Lin, J. Mao, Z. Fan, M. Gao, et al. (2026) EmbodiedSkills: a unified framework for orchestrating, training, and deploying VLA agents . arXiv preprint arXiv:2609.01281 . Cited by: §2.2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib109",
+      "text": "[98] Y. Wang, S. Huang, M. Li, et al. (2026) OpenWAM: an open, modular exploration towards systematic world-action model pretraining . arXiv preprint arXiv:2609.07398 . Cited by: §4.2.3 , Table 4 , Table 4 , Table 4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib69",
+      "text": "[99] Z. Wang, Z. Liu, J. Li, K. Huang, B. Xu, F. Kang, M. An, P. Wang, B. Jiang, Y. Wei, Y. Xietian, J. Pei, L. Hu, B. Jiang, H. Xue, Z. Wang, H. Sun, W. Li, W. Ouyang, X. He, Y. Liu, Y. Li, and Y. Zhou (2026) Matrix-Game 3.0: real-time and streaming interactive world model with long-horizon memory . arXiv preprint arXiv:2604.08995 . Cited by: §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib71",
+      "text": "[100] J. Wei, J. Bai, X. Yue, Z. Wang, X. Guo, C. Chen, F. Pu, F. Wu, Z. Yue, Y. Li, et al. (2026) XPACE: joint world and action modeling from heterogeneous experience . arXiv preprint arXiv:2609.17372 . Cited by: Figure 1 , Figure 1 , Table 1 , §1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib80",
+      "text": "[101] W. Wu, F. Lu, Y. Wang, S. Yang, S. Liu, F. Wang, Q. Zhu, H. Sun, Y. Wang, S. Ma, et al. (2026) A pragmatic VLA foundation model . arXiv preprint arXiv:2601.18692 . Cited by: §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib81",
+      "text": "[102] W. Wu, F. Wang, F. Lu, H. Sun, S. Liu, Y. Wang, Y. Yan, Y. Wang, S. Ma, X. Wang, et al. (2026) From foundation to application: improving VLA models in practice . arXiv preprint arXiv:2607.06403 . Cited by: Figure 1 , Figure 1 , §1 , §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib117",
+      "text": "[103] X. Xue, Y. Zhou, S. Tang, Z. Wang, Z. Lu, Z. Yin, and W. Ouyang (2026) SuffiCE: densifying supervision for context compaction in agentic reinforcement learning with suffix-compatibility estimation . arXiv preprint arXiv:2611.41420 . Cited by: §6 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib116",
+      "text": "[104] X. Xue, Y. Zhou, Z. Wang, S. Tang, P. Torr, W. Ouyang, L. Bai, and Z. Yin (2026) StraTA: incentivizing agentic reinforcement learning with strategic trajectory abstraction . arXiv preprint arXiv:2605.06642 . Cited by: §6 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib111",
+      "text": "[105] G. Yang, Z. Tu, Y. Yang, S. Mao, J. Dong, T. Chen, J. Peng, J. Xiong, J. Cao, J. Dai, W. Zhou, Y. Mu, and T. Wang (2026) EventVLA: event-driven visual evidence memory for long-horizon vision-language-action policies . arXiv preprint arXiv:2606.20092 . Cited by: §4.2.2 , Table 3 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib99",
+      "text": "[106] K. Yang, O. Russakovsky, and J. Deng (2019) SpatialSense: an adversarially crowdsourced benchmark for spatial relation recognition . In IEEE/CVF International Conference on Computer Vision (ICCV) , pp. 2051–2060 . Cited by: §A.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib112",
+      "text": "[107] Y. Yang, S. Zeng, T. Lin, X. Chang, D. Qi, J. Xiao, H. Liu, R. Chen, Y. Chen, D. Huo, F. Xiong, X. Wei, Z. Ma, and M. Xu (2026) ABot-M0: VLA foundation model for robotic manipulation with action manifold learning . arXiv preprint arXiv:2602.11236 . Cited by: §4.2.2 , Table 3 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib40",
+      "text": "[108] Y. Yang, S. Chen, J. Gao, and H. Zhang (2026) ORA: open robot-use agents . Note: https://haoailab.com/blogs/ora/ Cited by: §4.2.2 , Table 3 .",
+      "links": [
+        "https://haoailab.com/blogs/ora/"
+      ]
+    },
+    {
+      "id": "bib.bib123",
+      "text": "[109] D. Ye, Z. Liu, M. Sun, B. Shi, P. Zhao, H. Wu, H. Yu, S. Yang, X. Wu, Q. Guo, et al. (2020) Mastering complex control in MOBA games with deep reinforcement learning . In AAAI Conference on Artificial Intelligence , Vol. 34 , pp. 6672–6679 . Cited by: §F.2 , §3.4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib66",
+      "text": "[110] S. Ye, Y. Ge, K. Zheng, S. Gao, S. Yu, G. Kurian, S. Indupuru, Y. L. Tan, C. Zhu, J. Xiang, et al. (2026) World action models are zero-shot policies . arXiv preprint arXiv:2602.15922 . Cited by: Figure 1 , Figure 1 , Table 1 , §1 , §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib84",
+      "text": "[111] Q. Yu, Z. Zhang, R. Zhu, Y. Yuan, X. Zuo, Y. Yue, W. Dai, T. Fan, G. Liu, J. Liu, et al. (2025) DAPO: an open-source LLM reinforcement learning system at scale . In Advances in Neural Information Processing Systems (NeurIPS) , Vol. 38 . Cited by: §F.1 , §F.2 , §3.4 , §3.4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib39",
+      "text": "[112] J. Yuan, Y. Zuo, X. Huang, W. Zhang, K. Park, J. Yang, T. Zhang, R. Chen, Y. Ouyang, B. He, et al. (2026) Democratizing robot-use agents: a unified harness with open models . arXiv preprint arXiv:2611.01560 . Cited by: Table 1 , §1 , §1 , §2.2 , §2.2 , §4.2.1 , Table 2 , Table 2 , Table 2 , Table 2 , Table 2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib74",
+      "text": "[113] T. Yuan, Z. Dong, Y. Liu, and H. Zhao (2026) Fast-WAM: do world action models need test-time future imagination? . arXiv preprint arXiv:2603.16666 . Cited by: §A.2 , §4.2.2 , §4.2.3 , Table 3 , Table 4 , Table 4 , Table 4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib121",
+      "text": "[114] J. Zausinger, L. Pennig, K. Chlodny, V. Limbach, A. Ketteler, T. Prein, V. M. Singh, M. M. Danziger, and J. Born (2025) Regress, don’t guess – a regression-like loss on number tokens for language models . In International Conference on Machine Learning (ICML) , Cited by: §E.2 , §E.2 , §3.4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib75",
+      "text": "[115] Q. Zhang, L. Li, L. Zhang, S. Yang, Y. Luo, S. Li, R. Wang, J. Wang, J. Shao, G. Xu, et al. (2026) Native video-action pretraining for generalizable robot control . arXiv preprint arXiv:2607.08639 . Cited by: Figure 1 , Figure 1 , §1 , §2.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib56",
+      "text": "[116] W. Zhang, K. Wang, Y. Ouyang, X. Huang, L. Li, K. Su, W. Jin, W. Chai, H. Liang, Z. Dou, Y. Chen, and T. Chen (2026) An unexpected robot policy: early evaluations of GPT-6 Astra on RoboDojo and beyond . arXiv preprint arXiv:2609.24170 . Cited by: §1 , §2.2 , §4.2.1 , Table 2 , Table 2 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib87",
+      "text": "[117] Y. Zhang, B. Ni, X. Chen, H. Zhang, Y. Rao, H. Peng, Q. Lu, H. Hu, M. Guo, and S. Hu (2026) Bee: a high-quality corpus and full-stack suite to unlock advanced fully open MLLMs . In International Conference on Learning Representations (ICLR) , Cited by: §A.1 , §4.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib88",
+      "text": "[118] Y. Zhang, B. Ni, X. Chen, H. Zhang, Y. Rao, H. Peng, Q. Lu, H. Hu, M. Guo, and S. Hu (2026) Honey-Data-V2 . Note: https://huggingface.co/datasets/HoneyDataV2/Honey-Data-V2 External Links: Link Cited by: §A.1 , §4.1 .",
+      "links": [
+        "https://huggingface.co/datasets/HoneyDataV2/Honey-Data-V2",
+        "https://huggingface.co/datasets/HoneyDataV2/Honey-Data-V2"
+      ]
+    },
+    {
+      "id": "bib.bib17",
+      "text": "[119] Y. Zhang, H. Zhang, F. Gao, X. Li, Z. Liu, Y. Nie, C. Zhu, J. Qiu, Y. Yan, J. Liu, et al. (2026) Harness VLA: steering frozen VLAs into reliable manipulation primitives via memory-guided agents . arXiv preprint arXiv:2607.08448 . Cited by: Table 1 , §1 , §2.2 , Table 4 , Table 4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib90",
+      "text": "[120] B. Zhao, B. Wu, M. He, and T. Huang (2023) SVIT: scaling up visual instruction tuning . arXiv preprint arXiv:2307.04087 . Cited by: §A.1 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib106",
+      "text": "[121] Y. Zhao, Z. Li, Y. Pan, J. Tang, Z. Zhang, J. Xing, M. Reuss, Q. Peng, J. Chen, E. Xie, Z. Liu, and S. Han (2026) SANA-Robot: efficient world action model with hybrid memory . arXiv preprint arXiv:2611.28943 . Cited by: Table 10 , Table 10 , Table 10 , Table 10 , §4.2.1 , §4.2.3 , Table 2 , Table 4 , Table 4 , Table 4 , Table 4 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib51",
+      "text": "[122] X. Zhou, Y. Xu, G. Tie, Y. Chen, G. Zhang, D. Chu, P. Zhou, and L. Sun (2025) LIBERO-PRO: towards robust and fair evaluation of vision-language-action models beyond memorization . arXiv preprint arXiv:2510.03827 . Cited by: §A.2 , Table 5 , §B.2 , §1 , §1 , §1 , §3.1 , §3.2 , §4.1 , §4.2.3 , Table 4 , Table 4 , footnote 5 .",
+      "links": []
+    },
+    {
+      "id": "bib.bib92",
+      "text": "[123] Y. Zhu, O. Groth, M. Bernstein, and L. Fei-Fei (2016) Visual7W: grounded question answering in images . In IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) , pp. 4995–5004 . Cited by: §A.1 .",
+      "links": []
+    }
+  ],
+  "abs_status": 200,
+  "license_url": [
+    "http://creativecommons.org/licenses/by/4.0/"
+  ],
+  "hf_status": 200,
+  "s2_status": 200,
+  "s2_reference_count": 100,
+  "s2_paginated_record_count": 121,
+  "s2_second_page_count": 21,
+  "s2_second_page_status": 200,
+  "figure_failures": [
+    {
+      "url": "https://arxiv.org/html/2612.28879v1/fig_paradigm.png",
+      "caption": "Figure 1 : Three approaches to robot manipulation. (a) Vision-language-action (VLA) models [ 7 , 47 , 75 , 5 , 102 ] predict short action chunks. World-action models (WAMs) [ 55 , 46 , 110 , 115 , 100 ] also predict future video. (b) Modular robot-use frameworks [ 23 , 87 , 53 ] use a VLM to select external perception and motion tools. (c) Native-RUA writes Python code for 3D subgoals and uses fresh RGB and execution receipts to decide the next subgoal.\nSection 2 details these approaches.",
+      "error": "Truncated File Read"
+    }
+  ]
+}

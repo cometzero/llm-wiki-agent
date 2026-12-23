@@ -4,6 +4,10 @@
 - [Overview](overview.md) — living synthesis
 
 ## Sources
+- [Native-RUA 한국어 기술 번역](sources/native-rua-2612-28879-paper-ko.md) — 본문 기술 번역·선별 부록·수식 1–4·표 12개·검증한 figure asset 7개
+- [Native-RUA 분석](sources/native-rua-2612-28879-analysis.md) — calibrated geometry·event execution·memory freshness와 protocol 경계
+- [Native-RUA 핵심 참고문헌 10편](sources/native-rua-2612-28879-references.md) — API 121 record와 원문 bibliography 123 entry 대조
+- [Native-RUA 핵심 기술 학습](sources/native-rua-2612-28879-learning.md) — geometry·digit W1/recovery 교육 Python 두 block 실행 검증
 - [LWN Weekly 2026-12-10 한국어 기술 리포트](sources/lwn-weekly-edition-2026-12-10-1111140.md) — 특집 5편·단신 8개·각주 40개·보안 1,204행·공지 76개
 - [ReWAM 한국어 기술 번역](sources/rewam-2612-22746-paper-ko.md) — CC BY 4.0 본문·선별 부록·수식 1–8·표 1–28·figure asset 14개
 - [ReWAM 분석](sources/rewam-2612-22746-analysis.md) — representation·world/action gradient·protocol·latency/safety 경계
@@ -409,6 +413,7 @@
 - [Object-Centric Residual RL Korean Technical Translation](sources/object-centric-residual-rl-vla-enhancement-2606-18953-paper-ko.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 - [Qwen-RobotNav Korean Technical Translation](sources/qwen-robotnav-2606-18112-paper-ko.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 ## Entities
+- [Native-RUA](entities/NativeRUA.md) — calibrated RGB에서 Python subgoal과 guarded recovery를 학습하는 native robot-use VLM
 - [Publii](entities/Publii.md) — LWN 2026-12-10의 mechanism·운영 경계
 - [ReWAM](entities/ReWAM.md) — 아홉 representation의 IDM/WM/WAM 비교와 action-only ETI
 - [Agama Installer](entities/AgamaInstaller.md) — LWN 2026-12-03의 메커니즘·운영 경계
@@ -971,6 +976,8 @@
 - [Nvidia Robotics](entities/NvidiaRobotics.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 - [Qwen-RobotNav](entities/QwenRobotNav.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 ## Concepts
+- [Calibrated Action Anchoring](concepts/CalibratedActionAnchoring.md) — semantic pointing·analytic 3D·object-relative offset의 책임 분리
+- [Event-Bounded Robot Execution](concepts/EventBoundedRobotExecution.md) — physical event·receipt·state-version memory를 연결한 subgoal 실행
 - [Hierarchical Bandwidth Server](concepts/HierarchicalBandwidthServer.md) — LWN 2026-12-10의 mechanism·운영 경계
 - [Scatterlist Replacement](concepts/ScatterlistReplacement.md) — LWN 2026-12-10의 mechanism·운영 경계
 - [APT Repository Migration](concepts/APTRepositoryMigration.md) — LWN 2026-12-10의 mechanism·운영 경계

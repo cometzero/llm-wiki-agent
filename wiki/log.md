@@ -1668,3 +1668,10 @@ CC BY-SA 특집 5편·단신 독자 요약 8개·40 footnotes·보안 1,204행·
 ## [2026-12-18] graph | Knowledge graph rebuilt
 
 3302 nodes, 11209 edges (11209 extracted, 0 inferred).
+
+## [2026-12-23] ingest | HF Weekly 2026-W52 Native-RUA
+
+Selected arXiv:2612.28879 from current-week candidates after exact ID and distinctive-title raw/wiki searches returned no prior analysis. Added four CC BY 4.0 Korean deliverables: main technical-section translation with condensed prose and selected C–F appendix explanations, equations 1–4, all 12 numbered original tables in original-tables.txt, seven decoded/parsed and hashed PNG/SVG assets, ten bibliography-checked references (Semantic Scholar 121 records versus 123 original entries), and two executed final-Markdown educational Python blocks. Figure 1 PNG remained truncated after two attempts; original figure/caption link preserved. NVIDIA automatic ingest returned EOL HTTP 410; one bounded Codex retry found CLI absent, so four exact nested-path/final-byte-hash source pages and one entity/two concepts were materialized manually. Existing multi-source pages and prior overview retained. Preserved benchmark-specific post-training, simulation reasoning-time physics pause, mean-versus-pooled SR and separate FP4/FP8 latency-track SR. No model training, simulator rollout, real-vehicle, NPU or hardware safety reproduction.
+## [2026-12-23] graph | Knowledge graph rebuilt
+
+3309 nodes, 11239 edges (11239 extracted, 0 inferred).
