@@ -49,9 +49,33 @@
     "2611.30989",
     "2611.35081",
     "2612.05699",
-    "2612.22746"
+    "2612.22746",
+    "2612.28879"
   ],
   "runs": [
+    {
+      "date_kst": "2026-12-23 09:40:11 KST",
+      "week": "2026-W52",
+      "selected_paper_ids": ["2612.28879"],
+      "papers": [
+        {
+          "id": "2612.28879",
+          "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+          "week": "2026-W52",
+          "category": "raw/Robotics/HuggingFaceWeeklyPapers",
+          "raw_dir": "raw/Robotics/HuggingFaceWeeklyPapers/2026-W52/native-rua-2612-28879"
+        }
+      ],
+      "raw_paths": [
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W52/native-rua-2612-28879/paper-ko.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W52/native-rua-2612-28879/analysis.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W52/native-rua-2612-28879/references.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W52/native-rua-2612-28879/learning.md"
+      ],
+      "commit_hash": "b2cc81b98c0b9b30fd3355849241cba46cc08a6c",
+      "notes": "Selected current-week Native-RUA after exact ID and distinctive-title searches found no raw/wiki analysis. Four CC BY 4.0 Korean deliverables: main technical-section translation with condensed repetition, core equations 1-4 and selected C-F appendix explanations, all 12 numbered original tables in original-tables.txt, seven validated PNG/SVG assets, ten references cross-checked with 123 original bibliography entries (121 paginated Semantic Scholar records). Two final-Markdown educational Python blocks executed. Four exact nested-path/final-byte-hash sources, NativeRUA entity and two concepts; independent audit found all 3309 content pages indexed and global wikilink validation passed. Content push was verified against exact origin/personal hash before this state update. Prior processed IDs and run history preserved.",
+      "limitations": "Translation is a detailed main technical-body rendering with selected appendix explanations, not every original sentence or full appendix translation. Figure 1 PNG remained truncated after two attempts; original figure/caption link preserved. NVIDIA ingest returned EOL HTTP 410; one bounded Codex retry found CLI absent; source pages manually materialized. Normal graph inference bounded at 35 seconds after repeated HTTP 410, then --no-infer rebuilt 3309 nodes/11239 extracted edges; networkx unavailable. Benchmark-specific Stage 2-3 checkpoints, simulation reasoning-time physics pause, benchmark-equal mean versus episode pooling and FP4/FP8 latency SR 92.8% versus main BF16 results kept distinct. No policy training, simulator rollout, real-vehicle safety or NPU benchmark reproduced."
+    },
     {
       "date_kst": "2026-12-16 09:40:37 KST",
       "week": "2026-W51",
