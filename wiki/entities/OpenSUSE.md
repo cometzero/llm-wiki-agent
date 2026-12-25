@@ -2,8 +2,8 @@
 title: "openSUSE"
 type: entity
 tags: [linux-distribution, community, suse]
-sources: [lwn-weekly-edition-2026-05-21-1072730, lwn-weekly-edition-2026-12-03-1108400]
-last_updated: 2026-12-11
+sources: [lwn-weekly-edition-2026-05-21-1072730, lwn-weekly-edition-2026-12-03-1108400, lwn-weekly-edition-2026-12-17-1112856]
+last_updated: 2026-12-25
 ---
 
 ## Overview
@@ -25,3 +25,6 @@ last_updated: 2026-12-11
 [[AgamaInstaller]]의 Tumbleweed 전환은 YaST 유지보수 종료·profile 기반 재현성과 수동 package 선택·낮은 RAM 환경의 trade-off를 함께 다룬다. 발행 당시 연말 전환 계획이며 2GB 우회 설치 성공은 확인되지 않았다.
 
 출처: [[lwn-weekly-edition-2026-12-03-1108400]].
+
+## 2026-12: Governance Referendum
+[[OpenSUSEGovernance]]는 TSC·CMC 신설과 board의 arbitration·항소 권한을 명시하는 제안이다. Volunteer autonomy의 약화와 다영역 교착 해소라는 상반된 평가를 보존한다. [[lwn-weekly-edition-2026-12-17-1112856]]은 투표 마감 전 보도이므로 최종 결과를 뜻하지 않는다.

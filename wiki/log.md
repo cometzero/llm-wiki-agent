@@ -1675,3 +1675,11 @@ Selected arXiv:2612.28879 from current-week candidates after exact ID and distin
 ## [2026-12-23] graph | Knowledge graph rebuilt
 
 3309 nodes, 11239 edges (11239 extracted, 0 inferred).
+
+## [2026-12-25] ingest | LWN Weekly 2026-12-17
+
+Skipped newest 2026-12-24 edition and used public bigpage 1112856. Verified CC BY-SA 4.0 on five canonical feature pages and translated them fully with author/date attribution; nine unverified-license briefs/quotations are independently worded summaries. Preserved 56 explanatory footnotes, one absolute image URL without download, 1,384 security data rows (1,262 unique advisory IDs), 77 announcement links and event/RC tables. Codex CLI absent; normal NVIDIA ingest failed EOL HTTP 410 and one Codex ingest retry confirmed CLI absence. Manually materialized exact nested-path/final-byte-SHA-256 source and five class-level concepts; indexed additions and preserved prior synthesis. Feature URLs, code blocks, headings, security rows, image and footnote correspondences verified. Normal semantic graph attempt bounded at 75 seconds after repeated EOL errors; extracted-wikilink fallback required. PDF is an independently verified build-only attachment. No PR and no scheduler changes.
+
+## [2026-12-25] graph | Knowledge graph rebuilt
+
+3315 nodes, 11265 edges (11265 extracted, 0 inferred).

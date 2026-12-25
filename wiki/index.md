@@ -4,6 +4,7 @@
 - [Overview](overview.md) — living synthesis
 
 ## Sources
+- [LWN Weekly 2026-12-17 한국어 기술 리포트](sources/lwn-weekly-edition-2026-12-17-1112856.md) — 특집 5편·단신 9개·각주 56개·보안 1,384행·공지 77개
 - [Native-RUA 한국어 기술 번역](sources/native-rua-2612-28879-paper-ko.md) — 본문 기술 번역·선별 부록·수식 1–4·표 12개·검증한 figure asset 7개
 - [Native-RUA 분석](sources/native-rua-2612-28879-analysis.md) — calibrated geometry·event execution·memory freshness와 protocol 경계
 - [Native-RUA 핵심 참고문헌 10편](sources/native-rua-2612-28879-references.md) — API 121 record와 원문 bibliography 123 entry 대조
@@ -976,6 +977,11 @@
 - [Nvidia Robotics](entities/NvidiaRobotics.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 - [Qwen-RobotNav](entities/QwenRobotNav.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 ## Concepts
+- [openSUSE Governance Referendum 2026](concepts/OpenSUSEGovernance.md) — volunteer autonomy와 board/TSC/CMC 권한의 명시화
+- [High Memory Retirement](concepts/HighMemoryRetirement.md) — 32-bit direct map·page table의 점진적 전환과 회귀 위험
+- [Python Late-Bound Defaults](concepts/PythonLateBoundDefaults.md) — PEP 671 호출 시점 평가와 기존 default 호환성
+- [BPF Cancellation](concepts/BPFCancellation.md) — verifier 삽입 cleanup과 kernel 취소·언어 unwind의 차이
+- [Heterogeneous CPU Response Time](concepts/HeterogeneousResponseTime.md) — CPU capacity·frequency ramp-up과 latency/power 절충
 - [Calibrated Action Anchoring](concepts/CalibratedActionAnchoring.md) — semantic pointing·analytic 3D·object-relative offset의 책임 분리
 - [Event-Bounded Robot Execution](concepts/EventBoundedRobotExecution.md) — physical event·receipt·state-version memory를 연결한 subgoal 실행
 - [Hierarchical Bandwidth Server](concepts/HierarchicalBandwidthServer.md) — LWN 2026-12-10의 mechanism·운영 경계

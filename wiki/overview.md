@@ -1,5 +1,11 @@
 # Wiki Overview
 
+## 2026-12-17 LWN Weekly: Authority, Evaluation Time, and Resource Lifecycle
+- [[OpenSUSEGovernance]]는 비공식 기여 기반 자율성과 명시적 다영역 결정 권한의 균형을, [[PythonLateBoundDefaults]]는 정의 시점과 호출 시점의 평가 계약을 다룬다. 기사 시점 투표·PEP 논의를 현재 확정 결과로 해석하지 않는다.
+- [[HighMemoryRetirement]]의 주소 공간·DMA/application 호환성과 [[BPFCancellation]]의 resource cleanup은 추상화 단순화에도 기존 lifecycle·실패 경로 검증이 남음을 보여 준다. BPF maintainer-tree 병합과 모든 배포 커널 지원은 다르다.
+- [[HeterogeneousResponseTime]]는 task 선택 외에도 CPU capacity·frequency·utilization 추정의 반응 지연을 다룬다. 기존 [[HeterogeneousScheduling]]의 robot/NPU module 분산과 구분하고 power·latency 절충은 workload별로 평가한다.
+- [[lwn-weekly-edition-2026-12-17-1112856]]은 CC BY-SA 특집 5편 전문 번역·라이선스 미확인 단신 9개 독자 요약·해설 56개·원문 그림 URL 1개·보안 1,384행·공지 77개와 행사/RC 표를 보존한다. 자동 ingest의 NVIDIA EOL·Codex CLI 부재 뒤 exact-path/hash 수동 materialization으로 복구했다.
+
 ## 2026-W52: Calibrated Geometry와 Event-Bounded Native Robot Use
 - [[NativeRUA]]는 semantic 2D pointing과 learned object-relative offset 사이의 metric 3D를 analytic geometry로 계산한다. [[CalibratedActionAnchoring]]은 correct correspondence·calibration·visibility·reachability 조건에서 layout·initial pose coupling을 줄이며 policy success를 무조건 보증하지 않는다.
 - [[EventBoundedRobotExecution]]은 subgoal cell을 completion·contact·slip에서 끊고 fresh receipt를 state-version memory와 연결한다. Persistent static landmark와 stale moved-object estimate를 구분하며 recovery mask는 실패 evidence를 남기되 failed-action imitation을 억제한다.
