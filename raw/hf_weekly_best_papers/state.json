@@ -50,9 +50,33 @@
     "2611.35081",
     "2612.05699",
     "2612.22746",
-    "2612.28879"
+    "2612.28879",
+    "2612.41454"
   ],
   "runs": [
+    {
+      "date_kst": "2026-12-30 09:40:11 KST",
+      "week": "2026-W52",
+      "selected_paper_ids": ["2612.41454"],
+      "papers": [
+        {
+          "id": "2612.41454",
+          "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+          "week": "2026-W52",
+          "category": "raw/Robotics/HuggingFaceWeeklyPapers",
+          "raw_dir": "raw/Robotics/HuggingFaceWeeklyPapers/2026-W52/wam-vs-vla-2612-41454"
+        }
+      ],
+      "raw_paths": [
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W52/wam-vs-vla-2612-41454/paper-ko.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W52/wam-vs-vla-2612-41454/analysis.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W52/wam-vs-vla-2612-41454/references.md",
+        "raw/Robotics/HuggingFaceWeeklyPapers/2026-W52/wam-vs-vla-2612-41454/learning.md"
+      ],
+      "commit_hash": "b3eab0c231cc6237708da5d273abf6c703644e23",
+      "notes": "Current week 2026-W53 HTTP 404; selected supplied 2026-W52 highest-relevance VLA/WAM controlled-comparison candidate after exact ID/distinctive-title raw/wiki searches found no prior analysis. Native-RUA remained excluded. Four independently worded Korean synopsis/analysis/reference/learning deliverables, original educational SVG, ten original-bibliography-verified references (56 original entries vs 54 Semantic Scholar records, no next page). Two final-Markdown educational Python blocks executed. Four exact nested-path/final-byte-hash wiki source pages plus one entity and two concepts, additive overview/index/log; independent exact-path audit checked all 3322 content pages with zero missing, global wikilink validation passed. Deterministic graph 3322 nodes/11297 extracted edges. Content commit pushed and exact origin/personal hash read back before this state update. Existing processed IDs and history preserved.",
+      "limitations": "Original paper uses arXiv non-exclusive distribution license; paper-ko.md is an independent technical synopsis, not a full paper/Abstract translation, and original figures were linked rather than copied. NVIDIA automatic ingest EOL HTTP 410; one bounded Codex fallback found CLI absent, requiring manual materialization. Required normal graph attempt bounded at 35 seconds after repeated HTTP 410; --no-infer fallback used and networkx community detection unavailable. No policy training, simulator rollout, physical robot or vehicle safety/NPU benchmark reproduced. Kept task vs category vs pooled denominators, nominal vs actual dataset scale, separate frozen text-encoder cost and offline vs successful-physical-trial latency distinct."
+    },
     {
       "date_kst": "2026-12-23 09:40:11 KST",
       "week": "2026-W52",
