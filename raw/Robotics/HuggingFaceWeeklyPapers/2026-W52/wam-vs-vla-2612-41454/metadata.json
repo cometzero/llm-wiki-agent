@@ -1,0 +1,46 @@
+{
+  "id": "2612.41454",
+  "version": "v1",
+  "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+  "authors": ["Ying Wu", "Boxuan Dong", "Heshuai Li", "Xuanchen Liu", "Yuanhao Guo", "Junyi Hu", "Weijia Wu", "Zhenxiong Tan", "Weihao Yu"],
+  "submitted": "2026-12-24",
+  "week": "2026-W52",
+  "run_date_kst": "2026-12-30",
+  "category": "raw/Robotics/HuggingFaceWeeklyPapers",
+  "arxiv_url": "https://arxiv.org/abs/2612.41454v1",
+  "source_url": "https://arxiv.org/html/2612.41454v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.41454v1",
+  "hf_url": "https://huggingface.co/papers/2612.41454",
+  "github_url": "https://github.com/iPPLab/WAM-vs-VLA",
+  "selected_reason": "Supplied candidate highest relevance score for direct VLA/WAM action-expert/data-controlled study; exact ID/title raw/wiki searches found no prior analysis. Current ISO week 2026-W53 HTTP 404; previous-week candidate used.",
+  "source_license": "arXiv perpetual non-exclusive distribution license",
+  "source_license_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "translation_scope": "Independently worded Korean technical synopsis, not a full paper or Abstract translation. Full translation/figure redistribution permission not established.",
+  "figures": {
+    "original_figures_downloaded": 0,
+    "reason": "Original figure redistribution permission not established; original figure anchors retained in paper-ko.md. One independently authored educational SVG provided instead.",
+    "original_educational_svg": "figures/training-deployment.svg",
+    "svg_sha256": "751bf364b1c5aa6cb25422ce7f045ce12cd557aefd471d13cc8ac51ae164e60b",
+    "svg_verification": "XML parsed, no script/onload attributes"
+  },
+  "references": {
+    "semantic_scholar_http_status": 200,
+    "api_records": 54,
+    "api_next": null,
+    "original_bibliography_entries": 56,
+    "selected_original_verified": 10
+  },
+  "verification": {
+    "final_markdown_python_blocks_executed": 2,
+    "wiki_source_coverage": 4,
+    "source_hash": "SHA-256 final UTF-8 bytes, first 16 hexadecimal characters",
+    "exact_index_pages_checked": 3322,
+    "exact_index_missing": 0,
+    "graph_nodes": 3322,
+    "graph_edges": 11297,
+    "graph_mode": "--no-infer after required normal graph timed out at 35 seconds with NVIDIA EOL HTTP 410",
+    "ingest_mode": "manual deterministic source pages after NVIDIA HTTP 410 and one bounded Codex attempt failed: CLI absent",
+    "policy_training_or_robot_rollout_reproduced": false
+  },
+  "limitations": ["No original full translation or original image reproduction", "No policy training, simulator rollout, vehicle closed-loop, formal safety or NPU benchmark reproduced", "Semantic graph and networkx community detection unavailable; extracted wikilinks only"]
+}

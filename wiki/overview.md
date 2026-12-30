@@ -1,5 +1,11 @@
 # Wiki Overview
 
+## 2026-W52/12-30: Controlled WAM–VLA Comparison과 Training-Only Video Signal
+- [[WAMVLAControlledStudy]]는 동일 설계 638M expert·demonstration 아래 Qwen/Wan policy를 비교한다. [[ControlledPolicyComparison]]은 backbone pretraining·별도 5.68B text encoder·nominal budget의 차이가 남음을 명시한다.
+- [[TrainingOnlyVideoSupervision]]은 current-context action을 유지한 채 future prediction을 학습한다. VCT 제거가 여섯 설정에서 순위를 바꾸며, Joint의 additional success와 약 400ms chunk 비용은 기본형 약 83ms와 분리한다.
+- 62/114 standard-task win, Plus language 우세/background 열세, Pro base-task 대 task-category 분모 차이를 보존한다. Franka standard 78/100 대 72/100은 vehicle closed-loop·NPU·formal safety 결과가 아니다. [[ReWAM]]의 driving 결과와 한 순위로 합치지 않는다.
+- non-exclusive source license로 전문 번역/그림 복제 대신 독자 한국어 기술 synopsis·분석·참고문헌 10편·학습 자료와 original diagram을 추가했다. NVIDIA EOL HTTP 410·단일 Codex fallback CLI 부재 뒤 exact-path/hash source를 수동 materialize했으며 기존 corpus synthesis를 유지한다.
+
 ## 2026-12-17 LWN Weekly: Authority, Evaluation Time, and Resource Lifecycle
 - [[OpenSUSEGovernance]]는 비공식 기여 기반 자율성과 명시적 다영역 결정 권한의 균형을, [[PythonLateBoundDefaults]]는 정의 시점과 호출 시점의 평가 계약을 다룬다. 기사 시점 투표·PEP 논의를 현재 확정 결과로 해석하지 않는다.
 - [[HighMemoryRetirement]]의 주소 공간·DMA/application 호환성과 [[BPFCancellation]]의 resource cleanup은 추상화 단순화에도 기존 lifecycle·실패 경로 검증이 남음을 보여 준다. BPF maintainer-tree 병합과 모든 배포 커널 지원은 다르다.

@@ -4,6 +4,10 @@
 - [Overview](overview.md) — living synthesis
 
 ## Sources
+- [WAM–VLA 통제 비교 한국어 해설](sources/wam-vs-vla-2612-41454-paper-ko.md) — non-exclusive 원문의 독자 기술 synopsis·original diagram; 전문 번역 아님
+- [WAM–VLA 통제 비교 분석](sources/wam-vs-vla-2612-41454-analysis.md) — task 분모·VCT ablation·latency와 safety 범위
+- [WAM–VLA 핵심 참고문헌 10편](sources/wam-vs-vla-2612-41454-references.md) — 원문 56 entry·API 54 record와 identifier 대조
+- [WAM–VLA 핵심 기술 학습](sources/wam-vs-vla-2612-41454-learning.md) — reverse-flow·attention mask·budget 교육 예제
 - [LWN Weekly 2026-12-17 한국어 기술 리포트](sources/lwn-weekly-edition-2026-12-17-1112856.md) — 특집 5편·단신 9개·각주 56개·보안 1,384행·공지 77개
 - [Native-RUA 한국어 기술 번역](sources/native-rua-2612-28879-paper-ko.md) — 본문 기술 번역·선별 부록·수식 1–4·표 12개·검증한 figure asset 7개
 - [Native-RUA 분석](sources/native-rua-2612-28879-analysis.md) — calibrated geometry·event execution·memory freshness와 protocol 경계
@@ -414,6 +418,7 @@
 - [Object-Centric Residual RL Korean Technical Translation](sources/object-centric-residual-rl-vla-enhancement-2606-18953-paper-ko.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 - [Qwen-RobotNav Korean Technical Translation](sources/qwen-robotnav-2606-18112-paper-ko.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 ## Entities
+- [WAM–VLA Controlled Study](entities/WAMVLAControlledStudy.md) — matched action expert/data를 사용한 VLA/WAM manipulation 비교
 - [Native-RUA](entities/NativeRUA.md) — calibrated RGB에서 Python subgoal과 guarded recovery를 학습하는 native robot-use VLM
 - [Publii](entities/Publii.md) — LWN 2026-12-10의 mechanism·운영 경계
 - [ReWAM](entities/ReWAM.md) — 아홉 representation의 IDM/WM/WAM 비교와 action-only ETI
@@ -977,6 +982,8 @@
 - [Nvidia Robotics](entities/NvidiaRobotics.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 - [Qwen-RobotNav](entities/QwenRobotNav.md) — auto-indexed during 2026-W27 HF Weekly validation repair
 ## Concepts
+- [Controlled Policy Comparison](concepts/ControlledPolicyComparison.md) — expert·data·schedule·집계·runtime 통제의 범위
+- [Training-Only Video Supervision](concepts/TrainingOnlyVideoSupervision.md) — 미래 영상 학습 신호와 배포 dependency 분리
 - [openSUSE Governance Referendum 2026](concepts/OpenSUSEGovernance.md) — volunteer autonomy와 board/TSC/CMC 권한의 명시화
 - [High Memory Retirement](concepts/HighMemoryRetirement.md) — 32-bit direct map·page table의 점진적 전환과 회귀 위험
 - [Python Late-Bound Defaults](concepts/PythonLateBoundDefaults.md) — PEP 671 호출 시점 평가와 기존 default 호환성

@@ -1683,3 +1683,11 @@ Skipped newest 2026-12-24 edition and used public bigpage 1112856. Verified CC B
 ## [2026-12-25] graph | Knowledge graph rebuilt
 
 3315 nodes, 11265 edges (11265 extracted, 0 inferred).
+
+## [2026-12-30] ingest | HF Weekly 2026-W52 WAM–VLA controlled comparison
+
+Current week 2026-W53 returned HTTP 404; selected arXiv:2612.41454v1 from supplied previous-week candidates after exact ID and title-phrase searches found no existing raw/wiki analysis. Native-RUA 2612.28879 remained excluded. Added four independently worded Korean technical synopsis/analysis/reference/learning documents and one original educational SVG. Original arXiv non-exclusive distribution license does not establish translation/figure redistribution permission; no full translation or original figure replication was made. Original bibliography 56 entries and Semantic Scholar 54 records with no next page distinguished; ten references cross-checked. Automatic NVIDIA ingest failed EOL HTTP 410, one bounded Codex fallback found CLI absent; manually materialized four exact nested-path/final-byte-hash sources, one entity and two concepts. Preserved prior overview and existing multi-source pages. Kept aggregate/task/category denominators, nominal/exact data budgets, native text encoder cost and offline/physical latency separate; no policy training, robot rollout, vehicle safety or NPU reproduction.
+
+## [2026-12-30] graph | Knowledge graph rebuilt
+
+3322 nodes, 11297 edges (11297 extracted, 0 inferred).

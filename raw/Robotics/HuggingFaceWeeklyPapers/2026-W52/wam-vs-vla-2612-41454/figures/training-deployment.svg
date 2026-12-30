@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title desc">
+<title id="title">Training-only supervision versus deployment</title>
+<desc id="desc">An independently drawn educational diagram. Future video supervises a shared representation during training. Deployment uses only the current observation, instruction and robot state to generate actions.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="430" rx="18" fill="#f8fafc"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#0f172a">
+<text x="500" y="36" font-size="23">World supervision can be training-only</text>
+<text x="500" y="61" font-size="14">Original educational diagram; not a reproduced paper figure</text>
+<rect x="35" y="100" width="230" height="100" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+<text x="150" y="135" font-size="17">Current RGB + instruction</text><text x="150" y="165" font-size="17">+ robot state</text>
+<rect x="350" y="100" width="230" height="100" rx="12" fill="#dcfce7" stroke="#16a34a"/>
+<text x="465" y="143" font-size="18">Shared representation</text><text x="465" y="172" font-size="15">Backbone context</text>
+<rect x="685" y="100" width="270" height="100" rx="12" fill="#e0e7ff" stroke="#4f46e5"/>
+<text x="820" y="140" font-size="18">Action expert</text><text x="820" y="170" font-size="16">Numerical action chunk</text>
+<rect x="350" y="290" width="230" height="85" rx="12" fill="#fef3c7" stroke="#d97706"/>
+<text x="465" y="324" font-size="18">Future-video objective</text><text x="465" y="351" font-size="15">Training only</text>
+<text x="796" y="306" font-size="17">Deployment: no future video required</text><text x="796" y="339" font-size="15">Joint variant changes this contract</text>
+</g>
+<g fill="none" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"><path d="M265 150H345"/><path d="M580 150H680"/><path d="M465 290V205" stroke-dasharray="8 6"/></g>
+<text x="482" y="250" font-family="sans-serif" font-size="14" fill="#92400e">learning signal</text>
+<text x="500" y="410" font-family="sans-serif" text-anchor="middle" font-size="13" fill="#475569">Different training objectives can yield different policies with the same deployment interface.</text>
+</svg>
